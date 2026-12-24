@@ -2,7 +2,7 @@
 
 每天早上把自己的新闻来源排成一页中文报纸。
 
-- 改来源：编辑 `sources.txt`
+- 改来源：在 My Collections 的 **News sources** 里改。没有连接时，用 `sources.txt`
 - 改语言、条数、AI：编辑 `config.json`
 - 手动出一期：`python paper.py`，结果在 `docs/index.html`
 - 单篇中英对照：`python translate.py 文章网址`，结果在 `reading/`，不会发布
@@ -32,6 +32,12 @@ GitHub 的服务器连不到你电脑上的 `localhost`。换成本地 model 后
 
 其他兼容的云端 API 也能用，key 放在环境变量 `LLM_API_KEY`。
 `"provider": "none"` 则完全不用 AI，显示原标题。
+
+## 新闻来源
+
+GitHub secret `NEWS_SOURCES` 是 My Collections 的读取链接，在 My Collections 的 **News sources** 页面点 **Copy newspaper link** 取得。它只能读到来源的名称和网址。
+
+读不到时会改用 `sources.txt`，报纸照常出。每个来源的读取结果写在 `docs/sources.json`，是公开的。
 
 ## 收藏到 My Collections
 

@@ -1,6 +1,7 @@
 {
   "title": "The Daily Paper",
-  "language": "简体中文",
+  "language": "mostly simple English; one story in 简体中文 and one in 日本語; an item that is already Chinese or Japanese stays in its own language",
+  "translate_to": "简体中文",
   "utc_offset_hours": 9,
   "window_hours": 36,
   "story_count": 7,

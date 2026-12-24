@@ -49,9 +49,9 @@ class PaperTest(unittest.TestCase):
         self.assertEqual((s["image"], s["excerpt"]), ("https://y.test/t.jpg", "About it"))
 
     def collect(self, fetch, seen=()):
-        with patch.object(paper, "read_sources", lambda: iter([("A", "a"), ("B", "b")])), \
+        with patch.object(paper, "read_sources", lambda: [("A", "a"), ("B", "b")]), \
                 patch.object(paper, "fetch", fetch):
-            return paper.collect(NOW, 36, set(seen))
+            return paper.collect(NOW, 36, set(seen))[0]
 
     def test_window_and_duplicates(self):
         self.assertEqual([s["title"] for s in self.collect(lambda u: RSS)], ["New & good"])
@@ -74,6 +74,27 @@ class PaperTest(unittest.TestCase):
         ok = {"id": 1, "title": "标题", "summary": "摘要", "url": "https://evil.test"}
         got = paper.apply_picks({"stories": [ok, ok, {"id": 99, "title": "x", "summary": "y"}]}, [story(0), story(1)], 7)
         self.assertEqual([(s["title"], s["url"]) for s in got], [("标题", "https://a.test/1")])
+
+    def test_sources_from_my_collections(self):
+        rows = b'[{"name": "A", "url": "https://a.test/feed"}, {"name": "Bad", "url": "file:///x"}]'
+        with patch.dict("os.environ", {"NEWS_SOURCES": "https://db.test/rpc#key"}), \
+                patch("urllib.request.urlopen", lambda req, **k: io.BytesIO(rows)):
+            self.assertEqual(paper.read_sources(), [("A", "https://a.test/feed")])
+
+    def test_sources_fall_back_to_file(self):
+        def down(*a, **k):
+            raise OSError("down")
+        with patch.dict("os.environ", {"NEWS_SOURCES": "https://db.test/rpc#key"}), \
+                patch("urllib.request.urlopen", down):
+            self.assertGreater(len(paper.read_sources()), 5)
+
+    def test_ordinary_address_finds_its_feed(self):
+        page = b'<!doctype html><br><link title="x" href="/feed.xml" type="application/rss+xml" rel="alternate">'
+        pages = {"https://a.test/blog": page, "https://a.test/feed.xml": RSS}
+        with patch.object(paper, "fetch", pages.__getitem__):
+            self.assertEqual(len(paper.load_feed("https://a.test/blog", "A")), 2)
+        with patch.object(paper, "fetch", lambda u: b"<html><br></html>"), self.assertRaises(ValueError):
+            paper.load_feed("https://a.test/none", "A")
 
     def test_only_one_video_pick(self):
         reply = {"stories": [{"id": i, "title": "t", "summary": "s", "best": i > 0} for i in range(3)]}
@@ -108,7 +129,7 @@ class PaperTest(unittest.TestCase):
         self.assertEqual(translate.extract(page), [long])
 
     def test_translation_count(self):
-        cfg = {"language": "中文", "ai": {}}
+        cfg = {"translate_to": "中文", "ai": {}}
         with patch.object(ai, "ask_json", return_value={"lines": ["一"]}), self.assertRaises(ValueError):
             translate.translate(["a", "b"], cfg)
 

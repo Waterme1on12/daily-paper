@@ -2,7 +2,7 @@
 from html import escape as e
 from urllib.parse import urlencode
 
-FONTS = ("https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;900"
+FONTS = ("https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;900&family=Noto+Serif+JP:wght@400;900"
          "&family=Playfair+Display:wght@900&display=swap")
 CSS = """
 :root{--paper:#f7f3e9;--ink:#171512;--soft:#625c51;--line:#bdb5a4}
@@ -14,6 +14,8 @@ a:hover h2,a:hover h3,li a:hover b{text-decoration:underline;text-decoration-thi
 a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 h1,h2,h3{font-family:"Playfair Display","Noto Serif SC","Songti SC",SimSun,serif;font-weight:900;margin:0;text-wrap:pretty}
 h1{font-size:clamp(42px,10vw,84px);line-height:1.15;text-align:center;letter-spacing:-.02em}
+[lang=ja]{font-family:Georgia,"Noto Serif JP","Yu Mincho",serif}
+[lang=ja] h2,[lang=ja] h3{font-family:"Playfair Display","Noto Serif JP","Yu Mincho",serif}
 .bar{display:flex;justify-content:space-between;gap:12px;margin:18px 0 24px;padding:7px 0;border-block:1px solid var(--ink);border-top-width:3px;font-size:14px}
 .src{margin:12px 0 4px;color:var(--soft);font-size:13px}
 p{margin:8px 0 0}
@@ -54,7 +56,7 @@ li a{display:block}li span{display:block;margin-top:2px}
 """
 
 
-def document(title, body, lang="zh-CN"):
+def document(title, body, lang="en"):
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -73,20 +75,25 @@ def document(title, body, lang="zh-CN"):
 """
 
 
+def _lang(s):
+    code = {"en": "en", "zh": "zh-CN", "ja": "ja"}.get(s.get("lang"))
+    return f' lang="{code}"' if code else ""
+
+
 def _save(s, library):
     """Link that opens My Collections with this story filled in."""
     if not library:
         return ""
     story = urlencode({"url": s["url"], "title": s["title"], "description": s["summary"], "cover": s["image"]})
     return (f'<a class="save" href="{e(library)}#save?{e(story)}" target="_blank" rel="noopener" '
-            f'aria-label="收藏：{e(s["title"])}">♡ 收藏</a>')
+            f'aria-label="Save: {e(s["title"])}">♡ Save</a>')
 
 
 def _story(s, level, library):
     image = f'<img src="{e(s["image"])}" alt="" onerror="this.remove()">' if s["image"] else ""
-    best = ' <b class="best">适合做视频</b>' if s.get("best") else ""
-    why = f'<p class="why">为什么值得看：{e(s["why"])}</p>' if s.get("why") else ""
-    return (f'<article><a href="{e(s["url"])}">{image}<p class="src">{e(s["source"])}{best}</p>'
+    best = ' <b class="best">Good for a video</b>' if s.get("best") else ""
+    why = f'<p class="why">Why it matters: {e(s["why"])}</p>' if s.get("why") else ""
+    return (f'<article{_lang(s)}><a href="{e(s["url"])}">{image}<p class="src">{e(s["source"])}{best}</p>'
             f'<{level}>{e(s["title"])}</{level}><p class="sum">{e(s["summary"])}</p>{why}</a>{_save(s, library)}</article>')
 
 
@@ -99,14 +106,14 @@ def render_page(title, now, stories, note, base, library=""):
     if stories[1:4]:
         parts.append('<section class="grid">' + "".join(_story(s, "h3", library) for s in stories[1:4]) + "</section>")
     if stories[4:]:
-        rows = "".join(f'<li><a href="{e(s["url"])}"><b>{e(s["title"])}</b><span>{e(s["source"])}</span></a>{_save(s, library)}</li>'
+        rows = "".join(f'<li{_lang(s)}><a href="{e(s["url"])}"><b>{e(s["title"])}</b><span>{e(s["source"])}</span></a>{_save(s, library)}</li>'
                        for s in stories[4:])
         parts.append(f'<section class="also"><h2>Also worth a click</h2><ul>{rows}</ul></section>')
-    parts.append(f'<footer>{e(note)} <a href="{base}archive/index.html">往期报纸</a></footer>')
+    parts.append(f'<footer>{e(note)} <a href="{base}archive/index.html">Past editions</a></footer>')
     return document(title, "\n".join(parts))
 
 
 def render_archive(title, dates):
     rows = "".join(f'<li><a href="{d}.html"><b>{d}</b></a></li>' for d in dates)
-    return document(title, f'<h1>{e(title)}</h1><div class="bar"><span>往期报纸</span>'
-                           f'<a href="../index.html">今天</a></div><ul>{rows}</ul>')
+    return document(title, f'<h1>{e(title)}</h1><div class="bar"><span>Past editions</span>'
+                           f'<a href="../index.html">Today</a></div><ul>{rows}</ul>')
