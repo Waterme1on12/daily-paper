@@ -1,0 +1,93 @@
+"""Newspaper layout: masthead, lead, three columns, "Also worth a click"."""
+from html import escape as e
+
+FONTS = ("https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;900"
+         "&family=Playfair+Display:wght@900&display=swap")
+CSS = """
+:root{--paper:#f7f3e9;--ink:#171512;--soft:#625c51;--line:#bdb5a4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.7 Georgia,"Noto Serif SC","Songti SC",SimSun,serif}
+main{max-width:920px;margin:auto;padding:28px 24px 40px}
+a{color:inherit;text-decoration:none}
+a:hover h2,a:hover h3,li a:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+h1,h2,h3{font-family:"Playfair Display","Noto Serif SC","Songti SC",SimSun,serif;font-weight:900;margin:0;text-wrap:pretty}
+h1{font-size:clamp(42px,10vw,84px);line-height:1.15;text-align:center;letter-spacing:-.02em}
+.bar{display:flex;justify-content:space-between;gap:12px;margin:18px 0 24px;padding:7px 0;border-block:1px solid var(--ink);border-top-width:3px;font-size:14px}
+.src{margin:12px 0 4px;color:var(--soft);font-size:13px}
+p{margin:8px 0 0}
+img{display:block;width:100%;object-fit:cover;background:#e6dfcf}
+.lead img{aspect-ratio:2/1}
+.lead h2{font-size:clamp(28px,5.2vw,46px);line-height:1.25}
+.lead p:last-child{font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:28px;padding-top:22px;border-top:1px solid var(--ink)}
+.grid article{position:relative;min-width:0}
+.grid article+article::before{content:"";position:absolute;inset:0 auto 0 -18px;border-left:1px solid var(--line)}
+.grid img{aspect-ratio:3/2}
+.grid h3{font-size:21px;line-height:1.4}
+.grid p:last-child{font-size:15px}
+.also{margin-top:28px;padding-top:14px;border-top:3px solid var(--ink)}
+.also h2{font-size:22px}
+ul{list-style:none;margin:6px 0 0;padding:0}
+li{border-bottom:1px solid var(--line)}
+li a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0}
+li span{flex:none;color:var(--soft);font-size:13px}
+footer{margin-top:24px;color:var(--soft);font-size:13px}
+footer a{text-decoration:underline}
+@media(max-width:640px){
+main{padding:20px 18px 32px}
+.grid{grid-template-columns:1fr;gap:24px}
+.grid article+article{padding-top:24px;border-top:1px solid var(--line)}
+.grid article+article::before{display:none}
+.bar{font-size:12px;white-space:nowrap}
+li a{display:block}li span{display:block;margin-top:2px}
+}
+@media print{@page{size:A4;margin:10mm}main{padding:0;max-width:none}.lead img{aspect-ratio:3/1}footer{display:none}}
+"""
+
+
+def document(title, body, lang="zh-CN"):
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>{e(title)}</title>
+<link rel="stylesheet" href="{e(FONTS)}">
+<style>{CSS}</style>
+</head>
+<body><main>
+{body}
+</main></body>
+</html>
+"""
+
+
+def _story(s, level):
+    image = f'<img src="{e(s["image"])}" alt="" onerror="this.remove()">' if s["image"] else ""
+    return (f'<article><a href="{e(s["url"])}">{image}<p class="src">{e(s["source"])}</p>'
+            f'<{level}>{e(s["title"])}</{level}><p>{e(s["summary"])}</p></a></article>')
+
+
+def render_page(title, now, stories, note, base):
+    date = f"{now:%A, %B} {now.day}, {now.year}"
+    noun = "story" if len(stories) == 1 else "stories"
+    parts = [f"<header><h1>{e(title)}</h1><div class=\"bar\"><span>{date}</span>"
+             f"<span>{len(stories)} {noun} from your sources</span></div></header>",
+             f'<section class="lead">{_story(stories[0], "h2")}</section>']
+    if stories[1:4]:
+        parts.append('<section class="grid">' + "".join(_story(s, "h3") for s in stories[1:4]) + "</section>")
+    if stories[4:]:
+        rows = "".join(f'<li><a href="{e(s["url"])}"><b>{e(s["title"])}</b><span>{e(s["source"])}</span></a></li>'
+                       for s in stories[4:])
+        parts.append(f'<section class="also"><h2>Also worth a click</h2><ul>{rows}</ul></section>')
+    parts.append(f'<footer>{e(note)} <a href="{base}archive/index.html">往期报纸</a></footer>')
+    return document(title, "\n".join(parts))
+
+
+def render_archive(title, dates):
+    rows = "".join(f'<li><a href="{d}.html"><b>{d}</b></a></li>' for d in dates)
+    return document(title, f'<h1>{e(title)}</h1><div class="bar"><span>往期报纸</span>'
+                           f'<a href="../index.html">今天</a></div><ul>{rows}</ul>')

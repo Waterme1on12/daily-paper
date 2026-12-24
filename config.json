@@ -1,0 +1,12 @@
+{
+  "title": "The Daily Paper",
+  "language": "简体中文",
+  "utc_offset_hours": 9,
+  "window_hours": 36,
+  "story_count": 7,
+  "ai": {
+    "provider": "claude-code",
+    "model": "sonnet",
+    "base_url": ""
+  }
+}

@@ -1,0 +1,4 @@
+__pycache__/
+reading/
+.env
+.claude/

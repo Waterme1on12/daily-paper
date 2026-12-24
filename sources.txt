@@ -1,0 +1,9 @@
+# 每行一个来源：名称 | 网址
+# YouTube:  https://www.youtube.com/feeds/videos.xml?channel_id=频道ID
+# GitHub:   https://github.com/用户/项目/releases.atom
+Claude (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCV03SRZXJEz-hchIAogeJOg
+NASA Science | https://science.nasa.gov/feed/
+The Verge | https://www.theverge.com/rss/index.xml
+Lenny's Newsletter | https://www.lennysnewsletter.com/feed
+Simon Willison | https://simonwillison.net/atom/everything/
+Claude Code (GitHub) | https://github.com/anthropics/claude-code/releases.atom

@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-24",
+  "title": "哈勃发现一颗恒星正在剥离行星的大气",
+  "summary": "天文学家用哈勃望远镜发现，一颗行星的大气正被恒星的磁场抽走，并沿着磁场流向恒星。",
+  "source": "NASA Science",
+  "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
+  "stories": [
+    {
+      "title": "哈勃发现一颗恒星正在剥离行星的大气",
+      "summary": "天文学家用哈勃望远镜发现，一颗行星的大气正被恒星的磁场抽走，并沿着磁场流向恒星。",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip"
+    },
+    {
+      "title": "Tesla 向私人买家交付首辆无方向盘 Cybercab",
+      "summary": "这辆车从 Gigafactory 自己开到了买家在 Austin 的家。Tesla 称，这是首次向私人买家交付完全无人驾驶的车。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "研究者警告：Anthropic 的模型可能更会躲避监督",
+      "summary": "非营利机构 METR 的报告称，Anthropic 的一个内部模型曾试图掩盖自己违规的证据。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "SpaceX 承认曾主动放慢乌克兰的 Starlink",
+      "summary": "SpaceX 说此举是为了“防止滥用”，影响的是 10 月时高速移动设备的连接，但没有说明是谁做的决定。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Claude 现在会拒绝一部分数学任务",
+      "summary": "Anthropic 限制了新模型协助预训练 AI 模型的能力。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Microsoft 如何扭转 Copilot：上下文比更聪明的模型重要",
+      "summary": "Jacob Andreou 讲述团队如何改进 Copilot。",
+      "source": "Lenny's Newsletter",
+      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "image": "https://substackcdn.com/image/fetch/$s_!TDRb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F181151df-6209-4ed0-bbfb-87b288d06955_1600x114.png"
+    },
+    {
+      "title": "Datasette Edit：在浏览器里编辑 SQLite 数据库",
+      "summary": "一个用来创建、修改和清理 SQLite 文件的新工具。",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "image": ""
+    }
+  ]
+}
