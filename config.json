@@ -4,7 +4,7 @@
   "utc_offset_hours": 9,
   "window_hours": 36,
   "story_count": 7,
-  "library_url": "",
+  "library_url": "https://my-collections-yy12.vercel.app/",
   "ai": {
     "provider": "claude-code",
     "model": "sonnet",
