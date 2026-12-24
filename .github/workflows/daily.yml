@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "43 20 * * *" # 05:43 in Japan. GitHub may start late.
   workflow_dispatch:
+  push: # publishes the edition already in docs, without building a new one
+    branches: [main]
 
 permissions:
   contents: write
@@ -25,17 +27,20 @@ jobs:
         with:
           python-version: "3.13"
       - name: Install Claude Code
+        if: github.event_name != 'push'
         run: |
           if grep -q '"provider": "claude-code"' config.json; then
             npm install -g @anthropic-ai/claude-code
           fi
       - run: python -m unittest discover tests
       - name: Build the paper
+        if: github.event_name != 'push'
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
         run: python paper.py
       - name: Save the edition
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
