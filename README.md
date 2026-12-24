@@ -33,6 +33,10 @@ GitHub 的服务器连不到你电脑上的 `localhost`。换成本地 model 后
 其他兼容的云端 API 也能用，key 放在环境变量 `LLM_API_KEY`。
 `"provider": "none"` 则完全不用 AI，显示原标题。
 
+## 收藏到 My Collections
+
+把 My Collections 网站的网址填进 `config.json` 的 `library_url`，每条新闻就会出现“收藏”。留空则不显示。收藏、评分和笔记只存在 My Collections，不会写进报纸。
+
 ## Widget
 
 读取网站上的 `headline.json`：顶层的 `title`、`summary`、`source`、`url`、`image` 是头条，`stories` 是全部新闻。

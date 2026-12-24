@@ -86,6 +86,12 @@ class PaperTest(unittest.TestCase):
         s = {**story(0), "title": "<script>x</script>", "summary": "ok"}
         self.assertNotIn("<script>", render_page("P", NOW, [s], "", ""))
 
+    def test_save_link(self):
+        s = {**story(0), "title": 'A & "B"', "summary": "ok"}
+        page = render_page("P", NOW, [s], "", "", "https://lib.test/")
+        self.assertIn("https://lib.test/#save?url=https%3A%2F%2Fa.test%2F0&amp;title=A+%26+%22B%22", page)
+        self.assertNotIn("#save?", render_page("P", NOW, [s], "", ""))
+
     def test_article_text(self):
         long = "This paragraph is long enough to be kept."
         page = f"<main><nav><p>{long} menu</p></nav><p>{long[:20]}<a>{long[20:]}</a></p></main>"

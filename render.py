@@ -1,5 +1,6 @@
 """Newspaper layout: masthead, lead, three columns, "Also worth a click"."""
 from html import escape as e
+from urllib.parse import urlencode
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;900"
          "&family=Playfair+Display:wght@900&display=swap")
@@ -19,19 +20,24 @@ p{margin:8px 0 0}
 img{display:block;width:100%;object-fit:cover;background:#e6dfcf}
 .lead img{aspect-ratio:2/1}
 .lead h2{font-size:clamp(28px,5.2vw,46px);line-height:1.25}
-.lead p:last-child{font-size:18px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:28px;padding-top:22px;border-top:1px solid var(--ink)}
 .grid article{position:relative;min-width:0}
 .grid article+article::before{content:"";position:absolute;inset:0 auto 0 -18px;border-left:1px solid var(--line)}
 .grid img{aspect-ratio:3/2}
 .grid h3{font-size:21px;line-height:1.4}
-.grid p:last-child{font-size:15px}
 .also{margin-top:28px;padding-top:14px;border-top:3px solid var(--ink)}
 .also h2{font-size:22px}
 ul{list-style:none;margin:6px 0 0;padding:0}
 li{border-bottom:1px solid var(--line)}
 li a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0}
 li span{flex:none;color:var(--soft);font-size:13px}
+.save{display:inline-block;margin-top:6px;padding:6px 0;color:var(--soft);font-size:14px}
+.save:hover{color:var(--ink);text-decoration:underline}
+.lead p:last-of-type{font-size:18px}
+.grid p:last-of-type{font-size:15px}
+li{display:flex;align-items:baseline;gap:18px}
+li a:first-child{flex:1;min-width:0}
+li .save{flex:none;margin:0}
 footer{margin-top:24px;color:var(--soft);font-size:13px}
 footer a{text-decoration:underline}
 @media(max-width:640px){
@@ -65,22 +71,31 @@ def document(title, body, lang="zh-CN"):
 """
 
 
-def _story(s, level):
+def _save(s, library):
+    """Link that opens My Collections with this story filled in."""
+    if not library:
+        return ""
+    story = urlencode({"url": s["url"], "title": s["title"], "description": s["summary"], "cover": s["image"]})
+    return (f'<a class="save" href="{e(library)}#save?{e(story)}" target="_blank" rel="noopener" '
+            f'aria-label="收藏：{e(s["title"])}">♡ 收藏</a>')
+
+
+def _story(s, level, library):
     image = f'<img src="{e(s["image"])}" alt="" onerror="this.remove()">' if s["image"] else ""
     return (f'<article><a href="{e(s["url"])}">{image}<p class="src">{e(s["source"])}</p>'
-            f'<{level}>{e(s["title"])}</{level}><p>{e(s["summary"])}</p></a></article>')
+            f'<{level}>{e(s["title"])}</{level}><p>{e(s["summary"])}</p></a>{_save(s, library)}</article>')
 
 
-def render_page(title, now, stories, note, base):
+def render_page(title, now, stories, note, base, library=""):
     date = f"{now:%A, %B} {now.day}, {now.year}"
     noun = "story" if len(stories) == 1 else "stories"
     parts = [f"<header><h1>{e(title)}</h1><div class=\"bar\"><span>{date}</span>"
              f"<span>{len(stories)} {noun} from your sources</span></div></header>",
-             f'<section class="lead">{_story(stories[0], "h2")}</section>']
+             f'<section class="lead">{_story(stories[0], "h2", library)}</section>']
     if stories[1:4]:
-        parts.append('<section class="grid">' + "".join(_story(s, "h3") for s in stories[1:4]) + "</section>")
+        parts.append('<section class="grid">' + "".join(_story(s, "h3", library) for s in stories[1:4]) + "</section>")
     if stories[4:]:
-        rows = "".join(f'<li><a href="{e(s["url"])}"><b>{e(s["title"])}</b><span>{e(s["source"])}</span></a></li>'
+        rows = "".join(f'<li><a href="{e(s["url"])}"><b>{e(s["title"])}</b><span>{e(s["source"])}</span></a>{_save(s, library)}</li>'
                        for s in stories[4:])
         parts.append(f'<section class="also"><h2>Also worth a click</h2><ul>{rows}</ul></section>')
     parts.append(f'<footer>{e(note)} <a href="{base}archive/index.html">往期报纸</a></footer>')

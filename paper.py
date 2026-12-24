@@ -219,9 +219,10 @@ def main():
     seen = {u: d for u, d in seen.items() if d >= oldest and d != today}
     seen.update({s["url"]: today for s in chosen})
 
-    (SITE / "index.html").write_text(render_page(cfg["title"], now, chosen, note, ""), encoding="utf-8")
+    library = cfg.get("library_url", "")
+    (SITE / "index.html").write_text(render_page(cfg["title"], now, chosen, note, "", library), encoding="utf-8")
     (SITE / "archive" / f"{today}.html").write_text(
-        render_page(cfg["title"], now, chosen, note, "../"), encoding="utf-8")
+        render_page(cfg["title"], now, chosen, note, "../", library), encoding="utf-8")
     dates = sorted((p.stem for p in (SITE / "archive").glob("20*.html")), reverse=True)
     (SITE / "archive" / "index.html").write_text(render_archive(cfg["title"], dates), encoding="utf-8")
     public = [{k: s[k] for k in ("title", "summary", "source", "url", "image")} for s in chosen]

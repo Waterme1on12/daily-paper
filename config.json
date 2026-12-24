@@ -4,6 +4,7 @@
   "utc_offset_hours": 9,
   "window_hours": 36,
   "story_count": 7,
+  "library_url": "",
   "ai": {
     "provider": "claude-code",
     "model": "sonnet",
