@@ -1,4 +1,5 @@
-import json
+import gzip
+import io
 import sys
 import unittest
 from datetime import datetime, timezone
@@ -38,6 +39,10 @@ class PaperTest(unittest.TestCase):
     def test_malformed_feed_is_repaired(self):
         bad = RSS.replace(b"<rss>", b'<rss xmlns:a="x"xmlns:b="y">').replace(b"Old", b"Old & new")
         self.assertEqual(paper.parse_feed(bad, "A")[1]["title"], "Old & new")
+
+    def test_compressed_reply(self):
+        with patch("urllib.request.urlopen", lambda *a, **k: io.BytesIO(gzip.compress(RSS))):
+            self.assertEqual(paper.fetch("https://a.test"), RSS)
 
     def test_youtube(self):
         s = paper.parse_feed(YOUTUBE, "Y")[0]

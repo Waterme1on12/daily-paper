@@ -6,6 +6,7 @@ import sys
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+import zlib
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -24,7 +25,9 @@ def fetch(url, limit=8_000_000):
     if not is_web(url):
         raise ValueError(f"not a web address: {url}")
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-        return r.read(limit)
+        data = r.read(limit)
+    # Some servers compress the page even though we did not ask for it.
+    return zlib.decompressobj(31).decompress(data, limit) if data[:2] == b"\x1f\x8b" else data
 
 
 def is_web(url):
@@ -83,6 +86,8 @@ def parse_feed(data, source):
         date = parse_date(found.get("published") or found.get("pubDate") or found.get("updated") or found.get("date"))
         title = clean(found.get("title"))
         if title and is_web(link) and date:
+            # BBC feeds link a tiny copy of each photo.
+            image = image.replace("bbci.co.uk/ace/standard/240/", "bbci.co.uk/ace/standard/976/")
             excerpt = clean(found.get("description") or found.get("summary") or body)
             stories.append({"source": source, "title": title, "url": link, "date": date,
                             "excerpt": excerpt[:300], "image": image if is_web(image) else ""})
