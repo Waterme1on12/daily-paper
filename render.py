@@ -33,8 +33,10 @@ li a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;pa
 li span{flex:none;color:var(--soft);font-size:13px}
 .save{display:inline-block;margin-top:6px;padding:6px 0;color:var(--soft);font-size:14px}
 .save:hover{color:var(--ink);text-decoration:underline}
-.lead p:last-of-type{font-size:18px}
-.grid p:last-of-type{font-size:15px}
+.lead .sum{font-size:18px}
+.grid .sum{font-size:15px}
+.why{color:var(--soft);font-size:14px}
+.best{margin-left:6px;padding:1px 6px;border:1px solid var(--ink);color:var(--ink);font-size:12px}
 li{display:flex;align-items:baseline;gap:18px}
 li a:first-child{flex:1;min-width:0}
 li .save{flex:none;margin:0}
@@ -82,8 +84,10 @@ def _save(s, library):
 
 def _story(s, level, library):
     image = f'<img src="{e(s["image"])}" alt="" onerror="this.remove()">' if s["image"] else ""
-    return (f'<article><a href="{e(s["url"])}">{image}<p class="src">{e(s["source"])}</p>'
-            f'<{level}>{e(s["title"])}</{level}><p>{e(s["summary"])}</p></a>{_save(s, library)}</article>')
+    best = ' <b class="best">适合做视频</b>' if s.get("best") else ""
+    why = f'<p class="why">为什么值得看：{e(s["why"])}</p>' if s.get("why") else ""
+    return (f'<article><a href="{e(s["url"])}">{image}<p class="src">{e(s["source"])}{best}</p>'
+            f'<{level}>{e(s["title"])}</{level}><p class="sum">{e(s["summary"])}</p>{why}</a>{_save(s, library)}</article>')
 
 
 def render_page(title, now, stories, note, base, library=""):

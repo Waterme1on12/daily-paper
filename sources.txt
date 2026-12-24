@@ -7,3 +7,14 @@ The Verge | https://www.theverge.com/rss/index.xml
 Lenny's Newsletter | https://www.lennysnewsletter.com/feed
 Simon Willison | https://simonwillison.net/atom/everything/
 Claude Code (GitHub) | https://github.com/anthropics/claude-code/releases.atom
+MIT Technology Review | https://www.technologyreview.com/feed/
+MIT News | https://news.mit.edu/rss/topic/artificial-intelligence2
+Ars Technica | https://feeds.arstechnica.com/arstechnica/index
+BBC Technology | https://feeds.bbci.co.uk/news/technology/rss.xml
+BBC Science | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml
+IEEE Spectrum | https://spectrum.ieee.org/feeds/feed.rss
+Quanta Magazine | https://www.quantamagazine.org/feed/
+NASA News | https://www.nasa.gov/news-release/feed/
+OpenAI | https://openai.com/news/rss.xml
+Google AI | https://blog.google/technology/ai/rss/
+Google DeepMind | https://deepmind.google/blog/rss.xml

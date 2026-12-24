@@ -39,4 +39,4 @@ GitHub 的服务器连不到你电脑上的 `localhost`。换成本地 model 后
 
 ## Widget
 
-读取网站上的 `headline.json`：顶层的 `title`、`summary`、`source`、`url`、`image` 是头条，`stories` 是全部新闻。
+读取网站上的 `headline.json`：顶层的 `title`、`summary`、`source`、`url`、`image` 是头条，`why` 是推荐理由，`best` 表示适合做视频；`stories` 是全部新闻。

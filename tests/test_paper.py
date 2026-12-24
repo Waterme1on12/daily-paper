@@ -70,6 +70,11 @@ class PaperTest(unittest.TestCase):
         got = paper.apply_picks({"stories": [ok, ok, {"id": 99, "title": "x", "summary": "y"}]}, [story(0), story(1)], 7)
         self.assertEqual([(s["title"], s["url"]) for s in got], [("标题", "https://a.test/1")])
 
+    def test_only_one_video_pick(self):
+        reply = {"stories": [{"id": i, "title": "t", "summary": "s", "best": i > 0} for i in range(3)]}
+        got = paper.apply_picks(reply, [story(0), story(1), story(2)], 7)
+        self.assertEqual([s["best"] for s in got], [False, True, False])
+
     def test_ai_failure_still_prints(self):
         cfg = {"story_count": 3, "language": "中文", "ai": {"provider": "claude-code"}}
         with patch.object(ai, "ask_json", side_effect=RuntimeError("limit")):

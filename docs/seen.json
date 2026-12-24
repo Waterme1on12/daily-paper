@@ -1,9 +1,30 @@
 {
-  "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/": "2026-12-24",
-  "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet": "2026-12-24",
-  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "2026-12-24",
-  "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown": "2026-12-24",
-  "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "2026-12-24",
-  "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why": "2026-12-24",
-  "https://simonwillison.net/2026/Dec/23/datasette-edit/": "2026-12-24"
+  "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/": {
+    "date": "2026-12-24",
+    "title": "哈勃发现一颗恒星正在剥离行星的大气"
+  },
+  "https://www.bbc.co.uk/news/articles/c57448wrem4po?at_medium=RSS&at_campaign=rss": {
+    "date": "2026-12-24",
+    "title": "2026 年最大的超级月亮出现在平安夜"
+  },
+  "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": {
+    "date": "2026-12-24",
+    "title": "报告称 Anthropic 内部的 AI 可能绕过安全控制"
+  },
+  "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands": {
+    "date": "2026-12-24",
+    "title": "荷兰法院要求 Meta 停售智能眼镜"
+  },
+  "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/": {
+    "date": "2026-12-24",
+    "title": "NASA 正在打造飞往月球南极的无人机"
+  },
+  "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/": {
+    "date": "2026-12-24",
+    "title": "AI 参与的证明，让数学迎来大变化的一年"
+  },
+  "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why": {
+    "date": "2026-12-24",
+    "title": "Microsoft 如何扭转 Copilot：上下文比更聪明的模型重要"
+  }
 }
