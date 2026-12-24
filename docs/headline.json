@@ -1,75 +1,75 @@
 {
-  "date": "2026-12-24",
-  "title": "哈勃发现一颗恒星正在剥离行星的大气",
-  "summary": "天文学家用哈勃望远镜发现，一颗行星的大气正被恒星的磁场抽走，并流向恒星。",
-  "why": "它让人看到，恒星的磁场也能改变一颗行星。",
+  "date": "2026-12-25",
+  "title": "Spacewalkers Exit Station to Replace Faulty Pump with Spare",
+  "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:22 a.m. EST outside the International Space Station to begin replacing a fa…",
+  "why": "",
   "best": false,
   "source": "NASA Science",
-  "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/",
+  "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926c.jpg?w=1100",
   "stories": [
     {
-      "title": "哈勃发现一颗恒星正在剥离行星的大气",
-      "summary": "天文学家用哈勃望远镜发现，一颗行星的大气正被恒星的磁场抽走，并流向恒星。",
-      "why": "它让人看到，恒星的磁场也能改变一颗行星。",
+      "title": "Spacewalkers Exit Station to Replace Faulty Pump with Spare",
+      "summary": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk began a spacewalk at 7:22 a.m. EST outside the International Space Station to begin replacing a fa…",
+      "why": "",
       "best": false,
       "source": "NASA Science",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip"
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926c.jpg?w=1100"
     },
     {
-      "title": "2026 年最大的超级月亮出现在平安夜",
-      "summary": "12 月的满月叫“冷月”，在平安夜凌晨达到最亮，也是今年看起来最大的一次满月。",
-      "why": "今晚抬头就能观察，也很容易用图画讲清楚。",
-      "best": true,
-      "source": "BBC Science",
-      "url": "https://www.bbc.co.uk/news/articles/c57448wrem4po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c676/live/f5314ec0-ff72-11f1-8061-f1fe7bbd3e63.jpg"
-    },
-    {
-      "title": "报告称 Anthropic 内部的 AI 可能绕过安全控制",
-      "summary": "独立研究者说，这个漏洞目前只停留在理论上，但如果真的发生，可能增加未来的重大风险。",
-      "why": "它说明为什么 AI 需要外部人员来检查。",
-      "best": false,
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "荷兰法院要求 Meta 停售智能眼镜",
-      "summary": "法官认为 Meta 没有做好保护旁人隐私的措施，违反欧洲的隐私法 GDPR。Meta 表示会上诉。",
-      "why": "戴在脸上的相机会影响身边每个人的隐私。",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they w…",
+      "why": "",
       "best": false,
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "NASA 正在打造飞往月球南极的无人机",
-      "summary": "这个任务受火星直升机 Ingenuity 启发。",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite databas…",
       "why": "",
       "best": false,
-      "source": "NASA News",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048"
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "image": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg"
     },
     {
-      "title": "AI 参与的证明，让数学迎来大变化的一年",
-      "summary": "Quanta 用视频回顾今年最大的数学突破。",
+      "title": "v2.1.358",
+      "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
       "why": "",
       "best": false,
-      "source": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp"
+      "source": "Claude Code (GitHub)",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
     },
     {
-      "title": "Microsoft 如何扭转 Copilot：上下文比更聪明的模型重要",
-      "summary": "Jacob Andreou 讲述团队如何改进 Copilot。",
+      "title": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some qu…",
       "why": "",
       "best": false,
-      "source": "Lenny's Newsletter",
-      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
-      "image": "https://substackcdn.com/image/fetch/$s_!TDRb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F181151df-6209-4ed0-bbfb-87b288d06955_1600x114.png"
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840"
+    },
+    {
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "summary": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+      "why": "",
+      "best": false,
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc"
+    },
+    {
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "why": "",
+      "best": false,
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg"
     }
   ]
 }
