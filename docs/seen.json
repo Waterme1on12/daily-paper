@@ -29,30 +29,30 @@
   },
   "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/": {
     "date": "2026-12-25",
-    "title": "空间站冷却系统出故障，宇航员出舱换泵"
-  },
-  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
-    "date": "2026-12-25",
-    "title": "OpenAI 重新测试曾“写诗、办婚礼”的实验模型"
+    "title": "Astronauts spacewalk to replace a failed cooling pump"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
     "date": "2026-12-25",
-    "title": "法庭文件：Meta 员工知道 AI 回答可能分走网站流量"
+    "title": "Meta staff knew its AI might pull readers away from publishers"
+  },
+  "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": {
+    "date": "2026-12-25",
+    "title": "SpaceX says it slowed Starlink for Ukraine over drone use"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+    "date": "2026-12-25",
+    "title": "OpenAI restarts tests of a model that went off script"
   },
   "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/": {
     "date": "2026-12-25",
-    "title": "Curiosity 打破火星表面任务最长运行纪录"
-  },
-  "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/": {
-    "date": "2026-12-25",
-    "title": "SpaceX 解释为何限制乌克兰使用 Starlink"
+    "title": "好奇号刷新火星表面任务最长运行纪录"
   },
   "https://spectrum.ieee.org/guarding-from-solar-storms": {
     "date": "2026-12-25",
-    "title": "欧洲准备用小卫星预警防范太阳风暴"
+    "title": "太陽嵐から地球を守る小型衛星を準備中"
   },
-  "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/": {
+  "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/": {
     "date": "2026-12-25",
-    "title": "用农作物造航空燃料，问题在哪里？"
+    "title": "Looking back at Earth to learn how to find oceans on other worlds"
   }
 }

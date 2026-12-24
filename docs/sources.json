@@ -1,0 +1,107 @@
+{
+  "checked": "2026-12-25T00:25+09:00",
+  "sources": [
+    {
+      "name": "Claude (YouTube)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV03SRZXJEz-hchIAogeJOg",
+      "ok": true,
+      "found": 0
+    },
+    {
+      "name": "NASA Science",
+      "url": "https://science.nasa.gov/feed/",
+      "ok": true,
+      "found": 5
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "ok": true,
+      "found": 5
+    },
+    {
+      "name": "Lenny's Newsletter",
+      "url": "https://www.lennysnewsletter.com/feed",
+      "ok": true,
+      "found": 0
+    },
+    {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "ok": true,
+      "found": 2
+    },
+    {
+      "name": "Claude Code (GitHub)",
+      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "ok": true,
+      "found": 1
+    },
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/feed/",
+      "ok": true,
+      "found": 5
+    },
+    {
+      "name": "MIT News",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "ok": true,
+      "found": 1
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "ok": true,
+      "found": 5
+    },
+    {
+      "name": "BBC Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "ok": true,
+      "found": 3
+    },
+    {
+      "name": "BBC Science",
+      "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "ok": true,
+      "found": 5
+    },
+    {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/feeds/feed.rss",
+      "ok": true,
+      "found": 3
+    },
+    {
+      "name": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/feed/",
+      "ok": true,
+      "found": 0
+    },
+    {
+      "name": "NASA News",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "ok": true,
+      "found": 3
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "ok": true,
+      "found": 0
+    },
+    {
+      "name": "Google AI",
+      "url": "https://blog.google/technology/ai/rss/",
+      "ok": true,
+      "found": 0
+    },
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "ok": true,
+      "found": 0
+    }
+  ]
+}
