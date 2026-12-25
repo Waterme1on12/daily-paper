@@ -98,6 +98,37 @@ def parse_feed(data, source):
     return stories
 
 
+def load_source(url, name):
+    """Read a source. A website without a readable feed is tried at the usual places, then through Google News."""
+    try:
+        return load_feed(url, name)
+    except Exception as e:
+        problem = e
+    site = urllib.parse.urlsplit(url)
+    host = (site.hostname or "").removeprefix("www.")
+    # A feed address that is down today should be reported, not replaced.
+    is_feed = re.search(r"rss|feed|atom|\.xml", url, re.I)
+    if is_feed or host in ("", "youtube.com", "github.com", "news.google.com"):
+        raise problem
+    for path in ("/feed/", "/rss.xml"):
+        try:
+            items = parse_feed(fetch(f"{site.scheme}://{site.netloc}{path}"), name)
+        except Exception:
+            continue
+        if items:
+            return items
+    try:
+        items = parse_feed(fetch(f"https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=when:2d+site:{host}"), name)
+    except Exception:
+        items = []
+    if not items:
+        raise problem
+    for s in items:  # Google adds the site's name to each title, and its excerpt only repeats the title.
+        s["title"] = s["title"].rsplit(" - ", 1)[0]
+        s["excerpt"] = ""
+    return items
+
+
 def load_feed(url, name):
     """Read a feed. An ordinary web page is searched for the feed it announces."""
     repo = re.fullmatch(r"https://github\.com/([\w.-]+/[\w.-]+?)(/releases)?/?", url)
@@ -156,7 +187,7 @@ def collect(now, hours, seen):
     sources = read_sources()
     for name, url in sources:
         try:
-            items = load_feed(url, name)
+            items = load_source(url, name)
         except Exception as e:
             print(f"WARNING: {name}: {e}", file=sys.stderr)
             report.append({"name": name, "url": url, "ok": False, "found": 0})

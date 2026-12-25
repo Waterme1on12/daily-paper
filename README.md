@@ -35,7 +35,9 @@ GitHub 的服务器连不到你电脑上的 `localhost`。换成本地 model 后
 
 ## 新闻来源
 
-GitHub secret `NEWS_SOURCES` 是 My Collections 的读取链接，在 My Collections 的 **News sources** 页面点 **Copy newspaper link** 取得。它只能读到来源的名称和网址。
+GitHub secret `NEWS_SOURCES` 是 My Collections 的读取链接，在 My Collections 的 **News sources** 页面点 **Copy key** 取得。它只能读到来源的名称和网址。
+
+来源贴网站的普通网址就行：报纸会自己找 RSS，找不到就试常见位置，再不行就从 Google News 读那个网站的标题。
 
 读不到时会改用 `sources.txt`，报纸照常出。每个来源的读取结果写在 `docs/sources.json`，是公开的。
 

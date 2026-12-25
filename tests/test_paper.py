@@ -96,6 +96,24 @@ class PaperTest(unittest.TestCase):
         with patch.object(paper, "fetch", lambda u: b"<html><br></html>"), self.assertRaises(ValueError):
             paper.load_feed("https://a.test/none", "A")
 
+    def test_site_without_a_feed(self):
+        google = RSS.replace(b"</title>", b" - A News</title>")
+
+        def reader(pages):
+            def fetch(url):
+                if url in pages:
+                    return pages[url]
+                raise OSError("refused")
+            return fetch
+        with patch.object(paper, "fetch", reader({"https://a.test/rss.xml": RSS})):
+            self.assertEqual(len(paper.load_source("https://a.test/series/1/", "A")), 2)
+        with patch.object(paper, "fetch", lambda url: google if "news.google.com" in url and "site:a.test" in url else reader({})(url)):
+            found = paper.load_source("https://www.a.test/", "A")
+            self.assertEqual(len(found), 2)
+            self.assertFalse(any("A News" in s["title"] for s in found))
+            with self.assertRaises(OSError):  # a real feed that is down stays reported
+                paper.load_source("https://a.test/feed", "A")
+
     def test_only_one_video_pick(self):
         reply = {"stories": [{"id": i, "title": "t", "summary": "s", "best": i > 0} for i in range(3)]}
         got = paper.apply_picks(reply, [story(0), story(1), story(2)], 7)
