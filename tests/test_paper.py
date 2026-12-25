@@ -49,7 +49,7 @@ class PaperTest(unittest.TestCase):
         self.assertEqual((s["image"], s["excerpt"]), ("https://y.test/t.jpg", "About it"))
 
     def collect(self, fetch, seen=()):
-        with patch.object(paper, "read_sources", lambda: [("A", "a"), ("B", "b")]), \
+        with patch.object(paper, "read_sources", lambda: ([("A", "a"), ("B", "b")], True)), \
                 patch.object(paper, "fetch", fetch):
             return paper.collect(NOW, 36, set(seen))[0]
 
@@ -85,14 +85,16 @@ class PaperTest(unittest.TestCase):
         rows = b'[{"name": "A", "url": "https://a.test/feed"}, {"name": "Bad", "url": "file:///x"}]'
         with patch.dict("os.environ", {"NEWS_SOURCES": "https://db.test/rpc#key"}), \
                 patch("urllib.request.urlopen", lambda req, **k: io.BytesIO(rows)):
-            self.assertEqual(paper.read_sources(), [("A", "https://a.test/feed")])
+            self.assertEqual(paper.read_sources(), ([("A", "https://a.test/feed")], True))
 
     def test_sources_fall_back_to_file(self):
         def down(*a, **k):
             raise OSError("down")
         with patch.dict("os.environ", {"NEWS_SOURCES": "https://db.test/rpc#key"}), \
                 patch("urllib.request.urlopen", down):
-            self.assertGreater(len(paper.read_sources()), 5)
+            sources, connected = paper.read_sources()
+            self.assertGreater(len(sources), 5)
+            self.assertFalse(connected)
 
     def test_ordinary_address_finds_its_feed(self):
         page = b'<!doctype html><br><link title="x" href="/feed.xml" type="application/rss+xml" rel="alternate">'

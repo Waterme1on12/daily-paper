@@ -156,7 +156,7 @@ def load_feed(url, name):
 
 
 def read_sources():
-    """Sources kept in My Collections, or sources.txt when that is not connected."""
+    """Return (sources, connected): those kept in My Collections, or sources.txt when that is not connected."""
     link = os.environ.get("NEWS_SOURCES", "").strip()
     if link:
         try:
@@ -166,12 +166,12 @@ def read_sources():
                 rows = json.load(r)
             found = [(clean(s["name"]), s["url"].strip()) for s in rows if is_web(s["url"])]
             if found:
-                return found
+                return found, True
             print("WARNING: My Collections has no news sources yet, using sources.txt", file=sys.stderr)
         except Exception as e:
             # The address and key stay out of the public log.
             print(f"WARNING: My Collections could not be read ({type(e).__name__}), using sources.txt", file=sys.stderr)
-    return list(read_source_file())
+    return list(read_source_file()), False
 
 
 def read_source_file():
@@ -182,9 +182,9 @@ def read_source_file():
 
 
 def collect(now, hours, seen):
-    """Return recent unseen stories, newest first within each source, and how each source did."""
+    """Return recent unseen stories, newest first within each source, how each source did, and if My Collections was read."""
     stories, report, taken = [], [], set(seen)
-    sources = read_sources()
+    sources, connected = read_sources()
     for name, url in sources:
         try:
             items = load_source(url, name)
@@ -204,7 +204,7 @@ def collect(now, hours, seen):
         print(f"{name}: {kept}")
     if not any(r["ok"] for r in report):
         raise SystemExit("ERROR: every source failed; the last edition was kept")
-    return stories, report
+    return stories, report, connected
 
 
 def build_prompt(stories, cfg, recent=()):
@@ -306,8 +306,8 @@ def main():
     seen_file = SITE / "seen.json"
     seen = json.loads(seen_file.read_text(encoding="utf-8")) if seen_file.exists() else {}
     # Running twice in one day may reuse today's stories.
-    stories, report = collect(now, cfg["window_hours"], {u for u, s in seen.items() if s["date"] != today})
-    write_json(SITE / "sources.json", {"checked": now.isoformat(timespec="minutes"), "sources": report})
+    stories, report, connected = collect(now, cfg["window_hours"], {u for u, s in seen.items() if s["date"] != today})
+    write_json(SITE / "sources.json", {"checked": now.isoformat(timespec="minutes"), "connected": connected, "sources": report})
     if not stories:
         print("No new stories; the last edition was kept")
         return
