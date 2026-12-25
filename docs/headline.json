@@ -1,38 +1,28 @@
 {
   "date": "2026-12-25",
-  "title": "SpaceX says it limited satellite internet speeds in Ukraine",
-  "summary": "Elon Musk's company SpaceX says it restricted the speed of its satellite connections in Ukraine because of drone warfare. It claims Ukraine carried out \"extensive\" drone activity (flights by uncrewed aircraft) without permission.",
-  "why": "It shows how much control a private company can have over communications used in a war.",
+  "title": "Space station cooling repair hits snags on Christmas Eve spacewalk",
+  "summary": "One of the International Space Station's two cooling loops (systems that carry away heat) shut down on Dec. 21, and NASA says a tricky connector disrupted the first spacewalk to replace a faulty pump. NASA says the second spacewalk will be no earlier than Sunday, Dec. 27.",
+  "why": "It shows how astronauts fix vital equipment outside their home in space.",
   "best": false,
   "lang": "en",
-  "source": "BBC Technology",
-  "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+  "source": "NASA Science",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+  "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=2048",
   "stories": [
     {
-      "title": "SpaceX says it limited satellite internet speeds in Ukraine",
-      "summary": "Elon Musk's company SpaceX says it restricted the speed of its satellite connections in Ukraine because of drone warfare. It claims Ukraine carried out \"extensive\" drone activity (flights by uncrewed aircraft) without permission.",
-      "why": "It shows how much control a private company can have over communications used in a war.",
+      "title": "Space station cooling repair hits snags on Christmas Eve spacewalk",
+      "summary": "One of the International Space Station's two cooling loops (systems that carry away heat) shut down on Dec. 21, and NASA says a tricky connector disrupted the first spacewalk to replace a faulty pump. NASA says the second spacewalk will be no earlier than Sunday, Dec. 27.",
+      "why": "It shows how astronauts fix vital equipment outside their home in space.",
       "best": false,
       "lang": "en",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg"
+      "source": "NASA Science",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=2048"
     },
     {
-      "title": "Court filing: Meta staff saw AI could pull readers away from publishers",
-      "summary": "A filing in Entrepreneur magazine's copyright lawsuit quotes Meta employees discussing how its AI answers might take visitors from the websites the AI learned from. One wrote that Meta was benefiting from their content without sharing the money.",
-      "why": "It goes to a big question about AI: who gets paid when it learns from other people's work.",
-      "best": false,
-      "lang": "en",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Looking back at Earth to learn how to find oceans on distant worlds",
-      "summary": "A spacecraft observed Earth to help work out how to spot oceans on exoplanets, which are planets outside our solar system. Earth serves as an example of what a living planet looks like from space.",
-      "why": "Studying the one living planet we know can help scientists search for others like it.",
+      "title": "Looking back at Earth to learn how to find oceans on other worlds",
+      "summary": "A spacecraft watched Earth to help work out how to spot oceans on exoplanets (planets outside our solar system).",
+      "why": "Knowing what our living planet looks like from space could help in the study of other worlds.",
       "best": true,
       "lang": "en",
       "source": "Ars Technica",
@@ -40,44 +30,54 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg"
     },
     {
-      "title": "Space station repair hits snags during Christmas Eve spacewalk",
-      "summary": "Astronauts went outside to replace a faulty pump in one of the station's two cooling systems, but NASA says a \"finicky\" (hard to handle) connector caused trouble. A second spacewalk is set for no earlier than December 27.",
-      "why": "Cooling keeps the space station from getting too hot, so this urgent repair matters.",
+      "title": "South Korea suspects AI-powered hack exposed data of 860,000 travellers",
+      "summary": "South Korea's customs agency says a suspected AI-powered hack broke into its online system for travellers' declarations. It estimates that the personal data of about 860,000 people was exposed.",
+      "why": "It is a concrete warning that AI may be used to attack systems holding our personal information.",
       "best": false,
       "lang": "en",
-      "source": "BBC Science",
-      "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9576/live/677bff20-ffe1-11f1-857b-116d6e26972c.jpg"
+      "source": "scmp",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/6bb52b93-9840-4ea2-ae65-19f8c2684e8a_b4c54029.jpg?itok=_2LIx2fk&v=1798182883"
     },
     {
-      "title": "好奇号成为火星表面运行时间最长的任务",
-      "summary": "NASA 表示，2012 年着陆的 Curiosity 火星车打破了纪录，已工作 5,112 个火星日。一个火星日长 24 小时 39 分钟。",
-      "why": "一台机器能在另一颗星球上持续工作这么多年，非常难得。",
+      "title": "SpaceX says it limited satellite internet speeds in Ukraine",
+      "summary": "Elon Musk's company says it restricted speeds because Ukraine had carried out \"extensive\" unauthorised drone activity. Drones are aircraft with no pilot on board.",
+      "why": "It shows how much say a private company can have over technology used in a war.",
+      "best": false,
+      "lang": "en",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "法庭文件：Meta 员工知道 AI 回答可能抢走出版商的流量",
+      "summary": "在 Entrepreneur 杂志起诉 Meta 的版权案中，一份未遮盖的文件引述了员工的讨论：AI 回答可能让读者不再访问原网站。一名员工承认，公司从这些内容中获益，却没有分享收益。",
+      "why": "这关系到写内容的人能否在 AI 时代得到回报。",
       "best": false,
       "lang": "zh",
-      "source": "NASA News",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "太陽嵐から地球を守る小型衛星の準備",
-      "summary": "欧州の技術者たちが、CubeSat（箱形の部品を組み合わせた小型衛星）の「HENON」を準備しています。太陽嵐（太陽の激しい活動）による送電網やパイプラインへの影響を防ぐのに役立てる計画です。",
-      "why": "宇宙の出来事が地上の暮らしに影響することと、その備え方がわかります。",
-      "best": false,
-      "lang": "ja",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
-      "image": "https://spectrum.ieee.org/media-library/a-metal-assembly-containing-a-cylindrical-object-is-connected-to-multiple-wiring-harnesses-and-emits-a-faint-plume-of-bluish-lig.jpg?id=68908748&width=980"
-    },
-    {
-      "title": "The catch with jet fuel made from crops",
-      "summary": "Some \"sustainable aviation fuels\" (alternatives to normal jet fuel) can be made from crops like corn and soybeans. MIT Technology Review explains why growing our fuel is not as simple a fix as it sounds.",
-      "why": "It helps you question whether something labelled \"sustainable\" really is good for the environment.",
+      "title": "Should data centers go into orbit?",
+      "summary": "The Verge looks at SpaceX's plan to put data centers (buildings full of computers) in space, away from neighbours who don't want them nearby. Its headline argues that the night sky should not be used this way.",
+      "why": "It links the growing demand for computing power to what we may see in the sky.",
       "best": false,
       "lang": "en",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "中国の人型ロボット企業、現場での検証を加速",
+      "summary": "SEMICON.TODAYによると、中国では人型ロボットを自動車部品工場などの実際の現場で訓練する取り組みが進んでいます。2026年上半期の完成機の生産台数は4万台を超えたとのことです。",
+      "why": "ロボットが試作の段階から、実際の仕事で使う段階へ移れるかを知る手がかりになります。",
+      "best": false,
+      "lang": "ja",
+      "source": "semicon today",
+      "url": "https://semicon.today/archives/19202?utm_source=rss&utm_medium=rss&utm_campaign=%25e4%25b8%25ad%25e5%259b%25bd%25e3%2583%2592%25e3%2583%25a5%25e3%2583%25bc%25e3%2583%259e%25e3%2583%258e%25e3%2582%25a4%25e3%2583%2589%25e3%2583%25ad%25e3%2583%259c%25e3%2583%2583%25e3%2583%2588%25e4%25bc%2581%25e6%25a5%25ad%25e3%2581%258c%25e7%258f%25be%25e5%25a0%25b4%25e6%25a4%259c%25e8%25a8%25bc%25e3%2582%2592%25e5%258a%25a0",
+      "image": "https://semicon.today/manage/wp-content/uploads/2025/06/SRMICON.TODAY_SP.jpg"
     }
   ]
 }
