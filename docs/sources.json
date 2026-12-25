@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T00:25+09:00",
+  "checked": "2026-12-25T09:41+09:00",
   "sources": [
     {
       "name": "Claude (YouTube)",
@@ -47,7 +47,7 @@
       "name": "MIT News",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "found": 1
+      "found": 2
     },
     {
       "name": "Ars Technica",
@@ -59,7 +59,7 @@
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
       "ok": true,
-      "found": 3
+      "found": 2
     },
     {
       "name": "BBC Science",
@@ -71,7 +71,7 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/feeds/feed.rss",
       "ok": true,
-      "found": 3
+      "found": 2
     },
     {
       "name": "Quanta Magazine",
@@ -83,7 +83,7 @@
       "name": "NASA News",
       "url": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "found": 3
+      "found": 4
     },
     {
       "name": "OpenAI",
