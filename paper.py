@@ -314,7 +314,7 @@ def main():
     week_ago = (now.date() - timedelta(days=7)).isoformat()
     recent = [s["title"] for s in seen.values() if week_ago <= s["date"] < today]
     chosen, note = pick(stories, cfg, recent)
-    for s in chosen[:4]:
+    for s in chosen:
         s["image"] = s["image"] or find_image(s["url"])
 
     oldest = (now.date() - timedelta(days=SEEN_DAYS)).isoformat()

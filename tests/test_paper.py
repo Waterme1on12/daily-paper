@@ -57,6 +57,12 @@ class PaperTest(unittest.TestCase):
         self.assertEqual([s["title"] for s in self.collect(lambda u: RSS)], ["New & good"])
         self.assertEqual(self.collect(lambda u: RSS, ["https://a.test/1"]), [])
 
+    def test_every_story_has_a_photo_place(self):
+        stories = [{**paper.pick_without_ai([story(n)], 1)[0], "image": f"https://a.test/{n}.jpg" if n < 5 else ""} for n in range(6)]
+        page = render_page("P", NOW, stories, "", "")
+        self.assertIn('src="https://a.test/4.jpg"', page)
+        self.assertEqual(page.count('class="thumb"'), 2)
+
     def test_one_source_down(self):
         def fetch(u):
             if u == "a":

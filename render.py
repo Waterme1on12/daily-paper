@@ -28,7 +28,16 @@ img{display:block;width:100%;object-fit:cover;background:#e6dfcf}
 .grid img{aspect-ratio:3/2}
 .grid h3{font-size:21px;line-height:1.4}
 .also{margin-top:28px;padding-top:14px;border-top:3px solid var(--ink)}
-.also h2{font-size:22px}
+.also h2{font-size:28px}
+.also li{align-items:center;padding:16px 0}
+.also li a:first-child{display:flex;align-items:center;justify-content:flex-start;gap:20px;padding:0}
+.also .thumb{position:relative;flex:none;display:grid;place-items:center;width:190px;aspect-ratio:3/2;background:#e6dfcf;color:var(--soft);font:900 40px/1 "Playfair Display",Georgia,serif}
+.also .thumb img{position:absolute;inset:0;height:100%}
+.also .text{flex:1;min-width:0;color:inherit}
+.also .text>*{display:block}
+.also .src{margin:0 0 2px}
+.also b{font-size:20px;line-height:1.4}
+.also .sum{margin-top:4px;color:var(--ink);font-size:15px;line-height:1.6}
 ul{list-style:none;margin:6px 0 0;padding:0}
 li{border-bottom:1px solid var(--line)}
 li a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0}
@@ -51,6 +60,11 @@ main{padding:20px 18px 32px}
 .grid article+article::before{display:none}
 .bar{font-size:12px;white-space:nowrap}
 li a{display:block}li span{display:block;margin-top:2px}
+.also li{display:block}
+.also li a:first-child{align-items:flex-start;gap:14px}
+.also .thumb{display:grid;width:112px;margin:4px 0 0}
+.also b{font-size:18px}
+.also .sum{display:none}
 }
 @media print{@page{size:A4;margin:10mm}main{padding:0;max-width:none}.lead img{aspect-ratio:3/1}footer{display:none}}
 """
@@ -97,6 +111,14 @@ def _story(s, level, library):
             f'<{level}>{e(s["title"])}</{level}><p class="sum">{e(s["summary"])}</p>{why}</a>{_save(s, library)}</article>')
 
 
+def _more(s, library):
+    """A story below the main four: a photo beside its headline. Without a photo, the source's first letter."""
+    image = f'<img src="{e(s["image"])}" alt="" loading="lazy" onerror="this.remove()">' if s["image"] else ""
+    return (f'<li{_lang(s)}><a href="{e(s["url"])}"><span class="thumb"><i aria-hidden="true">{e(s["source"][:1])}</i>{image}</span>'
+            f'<span class="text"><span class="src">{e(s["source"])}</span><b>{e(s["title"])}</b>'
+            f'<span class="sum">{e(s["summary"])}</span></span></a>{_save(s, library)}</li>')
+
+
 def render_page(title, now, stories, note, base, library=""):
     date = f"{now:%A, %B} {now.day}, {now.year}"
     noun = "story" if len(stories) == 1 else "stories"
@@ -106,8 +128,7 @@ def render_page(title, now, stories, note, base, library=""):
     if stories[1:4]:
         parts.append('<section class="grid">' + "".join(_story(s, "h3", library) for s in stories[1:4]) + "</section>")
     if stories[4:]:
-        rows = "".join(f'<li{_lang(s)}><a href="{e(s["url"])}"><b>{e(s["title"])}</b><span>{e(s["source"])}</span></a>{_save(s, library)}</li>'
-                       for s in stories[4:])
+        rows = "".join(_more(s, library) for s in stories[4:])
         parts.append(f'<section class="also"><h2>Also worth a click</h2><ul>{rows}</ul></section>')
     parts.append(f'<footer>{e(note)} <a href="{base}archive/index.html">Past editions</a></footer>')
     return document(title, "\n".join(parts))
