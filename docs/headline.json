@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-25",
-  "title": "Space station cooling repair hits snags on Christmas Eve spacewalk",
-  "summary": "One of the International Space Station's two cooling loops (systems that carry away heat) shut down on Dec. 21, and NASA says a tricky connector disrupted the first spacewalk to replace a faulty pump. NASA says the second spacewalk will be no earlier than Sunday, Dec. 27.",
-  "why": "It shows how astronauts fix vital equipment outside their home in space.",
-  "best": false,
+  "date": "2026-12-26",
+  "title": "Tiny trackers are revealing the hidden lives of insects",
+  "summary": "MIT Technology Review describes how an entomologist (a scientist who studies insects) used a phone app to follow dots tracking a journey from central Florida to Ohio. Very small tracking devices are making this kind of view possible.",
+  "why": "It shows how shrinking technology can help scientists see where small creatures travel.",
+  "best": true,
   "lang": "en",
-  "source": "NASA Science",
-  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
-  "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=2048",
+  "source": "MIT Technology Review",
+  "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
   "stories": [
     {
-      "title": "Space station cooling repair hits snags on Christmas Eve spacewalk",
-      "summary": "One of the International Space Station's two cooling loops (systems that carry away heat) shut down on Dec. 21, and NASA says a tricky connector disrupted the first spacewalk to replace a faulty pump. NASA says the second spacewalk will be no earlier than Sunday, Dec. 27.",
-      "why": "It shows how astronauts fix vital equipment outside their home in space.",
-      "best": false,
-      "lang": "en",
-      "source": "NASA Science",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg?w=2048"
-    },
-    {
-      "title": "Looking back at Earth to learn how to find oceans on other worlds",
-      "summary": "A spacecraft watched Earth to help work out how to spot oceans on exoplanets (planets outside our solar system).",
-      "why": "Knowing what our living planet looks like from space could help in the study of other worlds.",
+      "title": "Tiny trackers are revealing the hidden lives of insects",
+      "summary": "MIT Technology Review describes how an entomologist (a scientist who studies insects) used a phone app to follow dots tracking a journey from central Florida to Ohio. Very small tracking devices are making this kind of view possible.",
+      "why": "It shows how shrinking technology can help scientists see where small creatures travel.",
       "best": true,
       "lang": "en",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg"
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600"
     },
     {
-      "title": "South Korea suspects AI-powered hack exposed data of 860,000 travellers",
-      "summary": "South Korea's customs agency says a suspected AI-powered hack broke into its online system for travellers' declarations. It estimates that the personal data of about 860,000 people was exposed.",
-      "why": "It is a concrete warning that AI may be used to attack systems holding our personal information.",
-      "best": false,
-      "lang": "en",
-      "source": "scmp",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/6bb52b93-9840-4ea2-ae65-19f8c2684e8a_b4c54029.jpg?itok=_2LIx2fk&v=1798182883"
-    },
-    {
-      "title": "SpaceX says it limited satellite internet speeds in Ukraine",
-      "summary": "Elon Musk's company says it restricted speeds because Ukraine had carried out \"extensive\" unauthorised drone activity. Drones are aircraft with no pilot on board.",
-      "why": "It shows how much say a private company can have over technology used in a war.",
-      "best": false,
-      "lang": "en",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "法庭文件：Meta 员工知道 AI 回答可能抢走出版商的流量",
-      "summary": "在 Entrepreneur 杂志起诉 Meta 的版权案中，一份未遮盖的文件引述了员工的讨论：AI 回答可能让读者不再访问原网站。一名员工承认，公司从这些内容中获益，却没有分享收益。",
-      "why": "这关系到写内容的人能否在 AI 时代得到回报。",
+      "title": "德国配音演员担心被AI取代",
+      "summary": "据BBC报道，数百名配音演员（为影视作品换上本地语言声音的人）几个月来一直反对一份合同。他们担心，这份合同最终可能让AI（人工智能）取代他们。",
+      "why": "这件事能帮你理解AI可能怎样影响人们的工作，以及合同为什么重要。",
       "best": false,
       "lang": "zh",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg"
     },
     {
-      "title": "Should data centers go into orbit?",
-      "summary": "The Verge looks at SpaceX's plan to put data centers (buildings full of computers) in space, away from neighbours who don't want them nearby. Its headline argues that the night sky should not be used this way.",
-      "why": "It links the growing demand for computing power to what we may see in the sky.",
+      "title": "Finland says it shot down a likely Russian cruise missile",
+      "summary": "Finland says the object it shot down was \"highly likely\" a Russian cruise missile (a guided weapon that flies somewhat like a small plane), Reuters reports. The headline also reports a new violation of Finland's airspace.",
+      "why": "A likely Russian missile being shot down by Finland is a serious security event for Europe.",
+      "best": false,
+      "lang": "en",
+      "source": "reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "高さ約52メートルのデータセンターをめぐり住民が提訴",
+      "summary": "Tom's Hardwareによると、印西市の住民が、データセンター（大量のコンピューターを置く施設）の計画を認めた民間企業を訴えています。住民側は、こうした施設は工場にあたり、住宅の近くに建てるべきではないと主張しています。",
+      "why": "AIなどを支える施設が、暮らしの場とどう共存するかを考えるきっかけになります。",
+      "best": false,
+      "lang": "ja",
+      "source": "tomshardware",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
+      "image": "https://cdn.mos.cms.futurecdn.net/SbNvBWUfbPVkt2pAPk8Ccm-1920-80.png"
+    },
+    {
+      "title": "Some humanoid robots are stepping back from legs",
+      "summary": "Humanoid robots are built like people so they can take on human jobs, but IEEE Spectrum says that promise has not yet come true. Its headline points to a move away from legs.",
+      "why": "It helps you compare the excitement around robot demonstrations with their use in real work.",
+      "best": false,
+      "lang": "en",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980"
+    },
+    {
+      "title": "Floods kill at least 115 in DR Congo's capital",
+      "summary": "Officials say at least 115 people have died in floods in Kinshasa, BBC reports. Causes of death included drowning, electric shock and collapsing buildings.",
+      "why": "It is a major disaster that shows the different ways flooding can put a city's people in danger.",
+      "best": false,
+      "lang": "en",
+      "source": "BBC Science",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Volkswagen's crisis may be a warning about China's car market",
+      "summary": "The Verge reports that the German carmaker is reeling from a $6.5 billion loss in one quarter (three months). It argues that Volkswagen faces a threat to its survival that money alone cannot fix.",
+      "why": "Trouble at such a large company can help explain how the global car business is changing.",
       "best": false,
       "lang": "en",
       "source": "The Verge",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "中国の人型ロボット企業、現場での検証を加速",
-      "summary": "SEMICON.TODAYによると、中国では人型ロボットを自動車部品工場などの実際の現場で訓練する取り組みが進んでいます。2026年上半期の完成機の生産台数は4万台を超えたとのことです。",
-      "why": "ロボットが試作の段階から、実際の仕事で使う段階へ移れるかを知る手がかりになります。",
-      "best": false,
-      "lang": "ja",
-      "source": "semicon today",
-      "url": "https://semicon.today/archives/19202?utm_source=rss&utm_medium=rss&utm_campaign=%25e4%25b8%25ad%25e5%259b%25bd%25e3%2583%2592%25e3%2583%25a5%25e3%2583%25bc%25e3%2583%259e%25e3%2583%258e%25e3%2582%25a4%25e3%2583%2589%25e3%2583%25ad%25e3%2583%259c%25e3%2583%2583%25e3%2583%2588%25e4%25bc%2581%25e6%25a5%25ad%25e3%2581%258c%25e7%258f%25be%25e5%25a0%25b4%25e6%25a4%259c%25e8%25a8%25bc%25e3%2582%2592%25e5%258a%25a0",
-      "image": "https://semicon.today/manage/wp-content/uploads/2025/06/SRMICON.TODAY_SP.jpg"
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100"
     }
   ]
 }

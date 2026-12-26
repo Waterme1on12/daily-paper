@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-25T16:46+09:00",
+  "checked": "2026-12-26T09:32+09:00",
   "connected": true,
   "sources": [
     {
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "ok": true,
-      "found": 5
+      "found": 3
     },
     {
       "name": "ascii",
@@ -24,19 +24,19 @@
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
       "ok": true,
-      "found": 2
+      "found": 3
     },
     {
       "name": "Claude (YouTube)",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV03SRZXJEz-hchIAogeJOg",
-      "ok": false,
+      "ok": true,
       "found": 0
     },
     {
       "name": "Claude Code (GitHub)",
       "url": "https://github.com/anthropics/claude-code/releases.atom",
       "ok": true,
-      "found": 1
+      "found": 0
     },
     {
       "name": "Google AI",
@@ -54,7 +54,7 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/feeds/feed.rss",
       "ok": true,
-      "found": 1
+      "found": 2
     },
     {
       "name": "Lenny's Newsletter",
@@ -78,7 +78,7 @@
       "name": "NASA News",
       "url": "https://www.nasa.gov/news-release/feed/",
       "ok": true,
-      "found": 3
+      "found": 1
     },
     {
       "name": "NASA Science",
@@ -120,7 +120,7 @@
       "name": "Simon Willison",
       "url": "https://simonwillison.net/atom/everything/",
       "ok": true,
-      "found": 2
+      "found": 3
     },
     {
       "name": "The Verge",
