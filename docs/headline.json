@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-26",
-  "title": "Tiny trackers are revealing the hidden lives of insects",
-  "summary": "MIT Technology Review describes how an entomologist (a scientist who studies insects) used a phone app to follow dots tracking a journey from central Florida to Ohio. Very small tracking devices are making this kind of view possible.",
-  "why": "It shows how shrinking technology can help scientists see where small creatures travel.",
-  "best": true,
+  "date": "2026-12-27",
+  "title": "China warns a US chip law could bring global economic chaos",
+  "summary": "China is warning about a US law on chips, the tiny parts that run electronic devices. The BBC reports that Trump has acknowledged it would \"likely cause a large-scale trade war, and worse\".",
+  "why": "A trade fight over chips between the US and China could affect economies around the world.",
+  "best": false,
   "lang": "en",
-  "source": "MIT Technology Review",
-  "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
+  "source": "BBC Technology",
+  "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
   "stories": [
     {
-      "title": "Tiny trackers are revealing the hidden lives of insects",
-      "summary": "MIT Technology Review describes how an entomologist (a scientist who studies insects) used a phone app to follow dots tracking a journey from central Florida to Ohio. Very small tracking devices are making this kind of view possible.",
-      "why": "It shows how shrinking technology can help scientists see where small creatures travel.",
-      "best": true,
-      "lang": "en",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600"
-    },
-    {
-      "title": "德国配音演员担心被AI取代",
-      "summary": "据BBC报道，数百名配音演员（为影视作品换上本地语言声音的人）几个月来一直反对一份合同。他们担心，这份合同最终可能让AI（人工智能）取代他们。",
-      "why": "这件事能帮你理解AI可能怎样影响人们的工作，以及合同为什么重要。",
+      "title": "China warns a US chip law could bring global economic chaos",
+      "summary": "China is warning about a US law on chips, the tiny parts that run electronic devices. The BBC reports that Trump has acknowledged it would \"likely cause a large-scale trade war, and worse\".",
+      "why": "A trade fight over chips between the US and China could affect economies around the world.",
       "best": false,
-      "lang": "zh",
+      "lang": "en",
       "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Finland says it shot down a likely Russian cruise missile",
-      "summary": "Finland says the object it shot down was \"highly likely\" a Russian cruise missile (a guided weapon that flies somewhat like a small plane), Reuters reports. The headline also reports a new violation of Finland's airspace.",
-      "why": "A likely Russian missile being shot down by Finland is a serious security event for Europe.",
-      "best": false,
-      "lang": "en",
-      "source": "reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "高さ約52メートルのデータセンターをめぐり住民が提訴",
-      "summary": "Tom's Hardwareによると、印西市の住民が、データセンター（大量のコンピューターを置く施設）の計画を認めた民間企業を訴えています。住民側は、こうした施設は工場にあたり、住宅の近くに建てるべきではないと主張しています。",
-      "why": "AIなどを支える施設が、暮らしの場とどう共存するかを考えるきっかけになります。",
+      "title": "米テキサスで半導体技術者の引き抜き合戦が過熱",
+      "summary": "韓国の毎日経済新聞によると、イーロン・マスク氏のTeraFabとTSMCが、サムスンの半導体（電子機器を動かす部品）工場の技術者を勧誘しています。一方、業界団体のSEMI財団は、技能を認定する仕組みを始めました。",
+      "why": "「高給で引き抜く」か「人を育てる」かという課題は、日本の新しい工場にも通じます。",
       "best": false,
       "lang": "ja",
-      "source": "tomshardware",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
-      "image": "https://cdn.mos.cms.futurecdn.net/SbNvBWUfbPVkt2pAPk8Ccm-1920-80.png"
+      "source": "semicon today",
+      "url": "https://semicon.today/archives/19032?utm_source=rss&utm_medium=rss&utm_campaign=%25e7%25b1%25b3%25e3%2583%2586%25e3%2582%25ad%25e3%2582%25b5%25e3%2582%25b9%25e3%2581%25a7%25e9%2581%258e%25e7%2586%25b1%25e3%2581%2599%25e3%2582%258b%25e6%258a%2580%25e8%25a1%2593%25e8%2580%2585%25e3%2581%25ae%25e5%25bc%2595%25e3%2581%258d%25e6%258a%259c%25e3%2581%258d%25e3%2580%2581semi%25e8%25b2%25a1%25e5%259b%25a3",
+      "image": "https://semicon.today/manage/wp-content/uploads/2026/12/image-18788961.jpg"
     },
     {
-      "title": "Some humanoid robots are stepping back from legs",
-      "summary": "Humanoid robots are built like people so they can take on human jobs, but IEEE Spectrum says that promise has not yet come true. Its headline points to a move away from legs.",
-      "why": "It helps you compare the excitement around robot demonstrations with their use in real work.",
+      "title": "AI能取代真人短剧吗？中国走在这股潮流前面",
+      "summary": "《南华早报》关注AI给微短剧（每集很短的网络剧）带来的变化，并称中国正引领这一趋势。制片人Xu Guodong此前做过一部真人短剧，播放量超过10亿次。",
+      "why": "它提出了一个做视频的人都关心的问题：AI会不会改变拍摄和表演的工作。",
       "best": false,
-      "lang": "en",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-      "image": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980"
+      "lang": "zh",
+      "source": "scmp",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/dad789c5-c5c1-44be-bd80-7618baaf9ca7_c1b22bc1.jpg?itok=N2RFFJWk&v=1798292675"
     },
     {
-      "title": "Floods kill at least 115 in DR Congo's capital",
-      "summary": "Officials say at least 115 people have died in floods in Kinshasa, BBC reports. Causes of death included drowning, electric shock and collapsing buildings.",
-      "why": "It is a major disaster that shows the different ways flooding can put a city's people in danger.",
-      "best": false,
-      "lang": "en",
-      "source": "BBC Science",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Volkswagen's crisis may be a warning about China's car market",
-      "summary": "The Verge reports that the German carmaker is reeling from a $6.5 billion loss in one quarter (three months). It argues that Volkswagen faces a threat to its survival that money alone cannot fix.",
-      "why": "Trouble at such a large company can help explain how the global car business is changing.",
-      "best": false,
+      "title": "A company says the US has opened the door to its deep-sea mining",
+      "summary": "The Trump administration certified one company's plans to mine the deep sea, meaning to collect minerals from the ocean floor. Democrats and lawmakers from other countries have criticized the US for trying to allow this on its own.",
+      "why": "It raises a big question: who gets to set the rules for the bottom of the ocean?",
+      "best": true,
       "lang": "en",
       "source": "The Verge",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Anthropic's Sholto Douglas says the 5.6 model is too cautious",
+      "summary": "In a quote shared by Simon Willison, Douglas calls 5.6 the smartest model available but \"spiky\", meaning uneven. Douglas says it worries too much about rules and guardrails (safety limits), which slows work inside the company.",
+      "why": "It shows the challenge of making AI that is both careful and useful.",
+      "best": false,
+      "lang": "en",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "image": ""
+    },
+    {
+      "title": "Israel says it killed Hezbollah's military chief of staff",
+      "summary": "Israel's army says an air strike in Lebanon killed Bilal Abu Issa, a top commander of the armed group Hezbollah. Lebanese security sources reported at least one death, and Hezbollah had not yet commented.",
+      "why": "The reported killing of a senior commander could matter for the conflict between Israel and Hezbollah.",
+      "best": false,
+      "lang": "en",
+      "source": "scmp",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/644aedc0-3673-4278-98cf-362cbdbbde5e_3253019f.jpg?itok=QGwNhDxJ&v=1798324737"
+    },
+    {
+      "title": "Your scalp is home to a tiny ecosystem",
+      "summary": "The South China Morning Post explains that every adult has a yeast, a kind of tiny fungus, called Malassezia living on the skin of their head. It is one part of a small living community in your hair.",
+      "why": "It is a surprising bit of everyday science about your own body.",
+      "best": false,
+      "lang": "en",
+      "source": "scmp",
+      "url": "https://www.scmp.com/lifestyle/health-wellness/article/3379122/how-keep-your-hair-healthy-and-looking-great-experts-top-tips-and-things-avoid",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/dea4eb8c-95ed-45ad-add8-855b3927978a_a0ee7632.jpg?itok=Ae1kkkjR&v=1798017150"
     }
   ]
 }
