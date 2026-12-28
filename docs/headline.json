@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-27",
-  "title": "China warns a US chip law could bring global economic chaos",
-  "summary": "China is warning about a US law on chips, the tiny parts that run electronic devices. The BBC reports that Trump has acknowledged it would \"likely cause a large-scale trade war, and worse\".",
-  "why": "A trade fight over chips between the US and China could affect economies around the world.",
+  "date": "2026-12-28",
+  "title": "Astronauts finish a second spacewalk to replace a failed space station pump",
+  "summary": "NASA says Anil Menon and Joshua Kutryk spent just over six hours outside the station on pump replacement work. The pump supports one of two cooling loops, which help control the station's temperature.",
+  "why": "It shows how astronauts repair vital equipment in space.",
   "best": false,
   "lang": "en",
-  "source": "BBC Technology",
-  "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+  "source": "NASA Science",
+  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+  "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-103-122726b.jpg?w=1200",
   "stories": [
     {
-      "title": "China warns a US chip law could bring global economic chaos",
-      "summary": "China is warning about a US law on chips, the tiny parts that run electronic devices. The BBC reports that Trump has acknowledged it would \"likely cause a large-scale trade war, and worse\".",
-      "why": "A trade fight over chips between the US and China could affect economies around the world.",
+      "title": "Astronauts finish a second spacewalk to replace a failed space station pump",
+      "summary": "NASA says Anil Menon and Joshua Kutryk spent just over six hours outside the station on pump replacement work. The pump supports one of two cooling loops, which help control the station's temperature.",
+      "why": "It shows how astronauts repair vital equipment in space.",
       "best": false,
       "lang": "en",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
+      "source": "NASA Science",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-103-122726b.jpg?w=1200"
     },
     {
-      "title": "米テキサスで半導体技術者の引き抜き合戦が過熱",
-      "summary": "韓国の毎日経済新聞によると、イーロン・マスク氏のTeraFabとTSMCが、サムスンの半導体（電子機器を動かす部品）工場の技術者を勧誘しています。一方、業界団体のSEMI財団は、技能を認定する仕組みを始めました。",
-      "why": "「高給で引き抜く」か「人を育てる」かという課題は、日本の新しい工場にも通じます。",
+      "title": "Trump will let a China AI chip bill become law without signing it",
+      "summary": "Reuters reports that President Trump will not sign the bill, which concerns AI chips and China, but will let it become law. AI chips are processors used to run artificial intelligence, and the headline does not give the bill's details.",
+      "why": "Rules on chips can shape the AI competition between the US and China.",
+      "best": false,
+      "lang": "en",
+      "source": "reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "A new analog chip aims at power-hungry AI data centers",
+      "summary": "IEEE Spectrum reports that Mythic AI will launch a chip called Vanguard in 2027 for large language models, the technology behind AI chatbots. It uses analog computing, which calculates with varying electrical signals instead of only 0s and 1s.",
+      "why": "It is a different approach to building hardware for AI's heavy workloads.",
+      "best": false,
+      "lang": "en",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=980"
+    },
+    {
+      "title": "A website guesses where you are by timing your internet connection",
+      "summary": "Roughly Here measures the delay between your browser and more than 50 public servers. Because signals in fiber-optic cables have a speed limit, those delays give clues about your approximate area.",
+      "why": "It is a simple, visual example of how physics can reveal information about your location.",
+      "best": true,
+      "lang": "en",
+      "source": "tomshardware",
+      "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
+      "image": "https://cdn.mos.cms.futurecdn.net/MeFmiq44a7fmBb2yAo6WiA-1920-80.jpg"
+    },
+    {
+      "title": "2026年の半導体市場、予測が大幅に上振れ",
+      "summary": "半導体の業界統計団体WSTSは、2025年12月には2026年の市場が26.3％伸びると予測していましたが、2026年12月の予測では126.6％増になりました。2027年も44％増の見通しですが、伸びはメモリ（データを記憶する部品）とロジック（計算や制御をする部品）に偏るとされています。",
+      "why": "半導体ブームの大きさと、その偏りがわかります。",
       "best": false,
       "lang": "ja",
       "source": "semicon today",
-      "url": "https://semicon.today/archives/19032?utm_source=rss&utm_medium=rss&utm_campaign=%25e7%25b1%25b3%25e3%2583%2586%25e3%2582%25ad%25e3%2582%25b5%25e3%2582%25b9%25e3%2581%25a7%25e9%2581%258e%25e7%2586%25b1%25e3%2581%2599%25e3%2582%258b%25e6%258a%2580%25e8%25a1%2593%25e8%2580%2585%25e3%2581%25ae%25e5%25bc%2595%25e3%2581%258d%25e6%258a%259c%25e3%2581%258d%25e3%2580%2581semi%25e8%25b2%25a1%25e5%259b%25a3",
-      "image": "https://semicon.today/manage/wp-content/uploads/2026/12/image-18788961.jpg"
+      "url": "https://semicon.today/archives/19103?utm_source=rss&utm_medium=rss&utm_campaign=%25e5%25b9%25b4%25e5%2588%259d%25e4%25ba%2588%25e6%25b8%25ac26%25ef%25bc%2585%25e5%25a2%2597%25e3%2581%258c%25e5%25b9%25b4%25e6%259c%25ab%25e3%2581%25ab%25e3%2581%25af127%25ef%25bc%2585%25e5%25a2%2597%25e3%2580%25812026%25e5%25b9%25b4%25e3%2581%25ae%25e5%258d%258a%25e5%25b0%258e%25e4%25bd%2593%25e5%25b8%2582%25e5%25a0%25b4",
+      "image": "https://semicon.today/manage/wp-content/uploads/2026/12/image-88ead300.jpg"
     },
     {
-      "title": "AI能取代真人短剧吗？中国走在这股潮流前面",
-      "summary": "《南华早报》关注AI给微短剧（每集很短的网络剧）带来的变化，并称中国正引领这一趋势。制片人Xu Guodong此前做过一部真人短剧，播放量超过10亿次。",
-      "why": "它提出了一个做视频的人都关心的问题：AI会不会改变拍摄和表演的工作。",
+      "title": "中美AI竞争下，东南亚还能两边都不选吗？",
+      "summary": "据《南华早报》报道，分析人士认为，东南亚国家想保持对本地AI基础设施（运行AI所需的设备和系统）的控制，代价可能越来越高。中美竞争可能迫使这些国家为两套技术分别维持系统。",
+      "why": "这说明大国竞争会影响其他国家的技术选择和成本。",
       "best": false,
       "lang": "zh",
       "source": "scmp",
-      "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/dad789c5-c5c1-44be-bd80-7618baaf9ca7_c1b22bc1.jpg?itok=N2RFFJWk&v=1798292675"
+      "url": "https://www.scmp.com/week-asia/economics/article/3379305/can-southeast-asia-afford-keep-its-options-open-us-china-ai-race",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/12323d6d-a4e3-44d6-8271-62593276544e_cd515702.jpg?itok=9yfjdZ3u&v=1798171505"
     },
     {
-      "title": "A company says the US has opened the door to its deep-sea mining",
-      "summary": "The Trump administration certified one company's plans to mine the deep sea, meaning to collect minerals from the ocean floor. Democrats and lawmakers from other countries have criticized the US for trying to allow this on its own.",
-      "why": "It raises a big question: who gets to set the rules for the bottom of the ocean?",
-      "best": true,
-      "lang": "en",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Anthropic's Sholto Douglas says the 5.6 model is too cautious",
-      "summary": "In a quote shared by Simon Willison, Douglas calls 5.6 the smartest model available but \"spiky\", meaning uneven. Douglas says it worries too much about rules and guardrails (safety limits), which slows work inside the company.",
-      "why": "It shows the challenge of making AI that is both careful and useful.",
+      "title": "Heatwave in Bolivia kills 13, president says",
+      "summary": "President Rodrigo Paz says 13 people have died as temperatures reached 40C. The BBC links the heatwave to El Niño, a natural warming of parts of the Pacific Ocean that affects weather around the world.",
+      "why": "It shows how changes in the ocean can be connected to dangerous weather on land.",
       "best": false,
       "lang": "en",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "image": ""
-    },
-    {
-      "title": "Israel says it killed Hezbollah's military chief of staff",
-      "summary": "Israel's army says an air strike in Lebanon killed Bilal Abu Issa, a top commander of the armed group Hezbollah. Lebanese security sources reported at least one death, and Hezbollah had not yet commented.",
-      "why": "The reported killing of a senior commander could matter for the conflict between Israel and Hezbollah.",
-      "best": false,
-      "lang": "en",
-      "source": "scmp",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/644aedc0-3673-4278-98cf-362cbdbbde5e_3253019f.jpg?itok=QGwNhDxJ&v=1798324737"
-    },
-    {
-      "title": "Your scalp is home to a tiny ecosystem",
-      "summary": "The South China Morning Post explains that every adult has a yeast, a kind of tiny fungus, called Malassezia living on the skin of their head. It is one part of a small living community in your hair.",
-      "why": "It is a surprising bit of everyday science about your own body.",
-      "best": false,
-      "lang": "en",
-      "source": "scmp",
-      "url": "https://www.scmp.com/lifestyle/health-wellness/article/3379122/how-keep-your-hair-healthy-and-looking-great-experts-top-tips-and-things-avoid",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/dea4eb8c-95ed-45ad-add8-855b3927978a_a0ee7632.jpg?itok=Ae1kkkjR&v=1798017150"
+      "source": "BBC Science",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
     }
   ]
 }

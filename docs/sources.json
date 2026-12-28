@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T08:59+09:00",
+  "checked": "2026-12-28T09:13+09:00",
   "connected": true,
   "sources": [
     {
@@ -18,19 +18,19 @@
       "name": "BBC Science",
       "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "found": 1
+      "found": 5
     },
     {
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
       "ok": true,
-      "found": 1
+      "found": 0
     },
     {
       "name": "Claude (YouTube)",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV03SRZXJEz-hchIAogeJOg",
       "ok": true,
-      "found": 1
+      "found": 2
     },
     {
       "name": "Claude Code (GitHub)",
@@ -48,13 +48,13 @@
       "name": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
       "ok": true,
-      "found": 0
+      "found": 1
     },
     {
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/feeds/feed.rss",
       "ok": true,
-      "found": 0
+      "found": 1
     },
     {
       "name": "Lenny's Newsletter",
@@ -84,7 +84,7 @@
       "name": "NASA Science",
       "url": "https://science.nasa.gov/feed/",
       "ok": true,
-      "found": 0
+      "found": 4
     },
     {
       "name": "OpenAI",
@@ -120,13 +120,13 @@
       "name": "Simon Willison",
       "url": "https://simonwillison.net/atom/everything/",
       "ok": true,
-      "found": 2
+      "found": 3
     },
     {
       "name": "The Verge",
       "url": "https://www.theverge.com/rss/index.xml",
       "ok": true,
-      "found": 4
+      "found": 2
     },
     {
       "name": "tomshardware",
