@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-28",
-  "title": "Astronauts finish a second spacewalk to replace a failed space station pump",
-  "summary": "NASA says Anil Menon and Joshua Kutryk spent just over six hours outside the station on pump replacement work. The pump supports one of two cooling loops, which help control the station's temperature.",
-  "why": "It shows how astronauts repair vital equipment in space.",
+  "date": "2026-12-29",
+  "title": "Trump calls Cuba a 'direct threat' after ordering strikes on Havana",
+  "summary": "Reuters reports that US President Trump ordered overnight military strikes on Havana, Cuba's capital. He has since called Cuba a \"direct threat\" to the United States.",
+  "why": "Military strikes by the US on a nearby country are a major event that could affect world politics.",
   "best": false,
   "lang": "en",
-  "source": "NASA Science",
-  "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
-  "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-103-122726b.jpg?w=1200",
+  "source": "reuters",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+  "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
   "stories": [
     {
-      "title": "Astronauts finish a second spacewalk to replace a failed space station pump",
-      "summary": "NASA says Anil Menon and Joshua Kutryk spent just over six hours outside the station on pump replacement work. The pump supports one of two cooling loops, which help control the station's temperature.",
-      "why": "It shows how astronauts repair vital equipment in space.",
-      "best": false,
-      "lang": "en",
-      "source": "NASA Science",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-103-122726b.jpg?w=1200"
-    },
-    {
-      "title": "Trump will let a China AI chip bill become law without signing it",
-      "summary": "Reuters reports that President Trump will not sign the bill, which concerns AI chips and China, but will let it become law. AI chips are processors used to run artificial intelligence, and the headline does not give the bill's details.",
-      "why": "Rules on chips can shape the AI competition between the US and China.",
+      "title": "Trump calls Cuba a 'direct threat' after ordering strikes on Havana",
+      "summary": "Reuters reports that US President Trump ordered overnight military strikes on Havana, Cuba's capital. He has since called Cuba a \"direct threat\" to the United States.",
+      "why": "Military strikes by the US on a nearby country are a major event that could affect world politics.",
       "best": false,
       "lang": "en",
       "source": "reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "A new analog chip aims at power-hungry AI data centers",
-      "summary": "IEEE Spectrum reports that Mythic AI will launch a chip called Vanguard in 2027 for large language models, the technology behind AI chatbots. It uses analog computing, which calculates with varying electrical signals instead of only 0s and 1s.",
-      "why": "It is a different approach to building hardware for AI's heavy workloads.",
-      "best": false,
-      "lang": "en",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/analog-ai-chips",
-      "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=980"
-    },
-    {
-      "title": "A website guesses where you are by timing your internet connection",
-      "summary": "Roughly Here measures the delay between your browser and more than 50 public servers. Because signals in fiber-optic cables have a speed limit, those delays give clues about your approximate area.",
-      "why": "It is a simple, visual example of how physics can reveal information about your location.",
+      "title": "Invisible light could make indoor air safer",
+      "summary": "New lamps use ultraviolet light, which our eyes cannot see, to zap disease germs indoors. MIT Technology Review says they could join air filters and fresh air as defenses against viruses like flu, if they catch on.",
+      "why": "It shows a new way we might cut the spread of illness in shared rooms.",
       "best": true,
       "lang": "en",
-      "source": "tomshardware",
-      "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
-      "image": "https://cdn.mos.cms.futurecdn.net/MeFmiq44a7fmBb2yAo6WiA-1920-80.jpg"
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600"
     },
     {
-      "title": "2026年の半導体市場、予測が大幅に上振れ",
-      "summary": "半導体の業界統計団体WSTSは、2025年12月には2026年の市場が26.3％伸びると予測していましたが、2026年12月の予測では126.6％増になりました。2027年も44％増の見通しですが、伸びはメモリ（データを記憶する部品）とロジック（計算や制御をする部品）に偏るとされています。",
-      "why": "半導体ブームの大きさと、その偏りがわかります。",
+      "title": "iPhoneの弱点修正が1年で2倍超に、AI時代は早めの更新が大切",
+      "summary": "ASCIIによると、AIの活用で脆弱性（悪用されるおそれのある弱点）が速く見つかるようになり、2026年にiOSで修正された数は前年の2倍を超えました。攻撃する側もAIを使っています。",
+      "why": "スマホの更新を後回しにすることが危険かもしれない理由がわかります。",
       "best": false,
       "lang": "ja",
-      "source": "semicon today",
-      "url": "https://semicon.today/archives/19103?utm_source=rss&utm_medium=rss&utm_campaign=%25e5%25b9%25b4%25e5%2588%259d%25e4%25ba%2588%25e6%25b8%25ac26%25ef%25bc%2585%25e5%25a2%2597%25e3%2581%258c%25e5%25b9%25b4%25e6%259c%25ab%25e3%2581%25ab%25e3%2581%25af127%25ef%25bc%2585%25e5%25a2%2597%25e3%2580%25812026%25e5%25b9%25b4%25e3%2581%25ae%25e5%258d%258a%25e5%25b0%258e%25e4%25bd%2593%25e5%25b8%2582%25e5%25a0%25b4",
-      "image": "https://semicon.today/manage/wp-content/uploads/2026/12/image-88ead300.jpg"
+      "source": "ascii",
+      "url": "https://ascii.jp/elem/000/004/465/4465006/?rss",
+      "image": "https://ascii.jp/img/2026/12/28/4572546/s/e5669a5b54677e7d.jpg"
     },
     {
-      "title": "中美AI竞争下，东南亚还能两边都不选吗？",
-      "summary": "据《南华早报》报道，分析人士认为，东南亚国家想保持对本地AI基础设施（运行AI所需的设备和系统）的控制，代价可能越来越高。中美竞争可能迫使这些国家为两套技术分别维持系统。",
-      "why": "这说明大国竞争会影响其他国家的技术选择和成本。",
+      "title": "中国拟制定一部共81条的综合性人工智能法律",
+      "summary": "据 Tom's Hardware 报道，中国最高立法机关将审议一份AI法律草案，内容包括整合现有规定、设立监管机构，并对国内外AI实行分级安全标准（按级别设定不同要求）。该法预计明年通过。",
+      "why": "这关系到一个AI大国将如何管理这项技术。",
       "best": false,
       "lang": "zh",
-      "source": "scmp",
-      "url": "https://www.scmp.com/week-asia/economics/article/3379305/can-southeast-asia-afford-keep-its-options-open-us-china-ai-race",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/12323d6d-a4e3-44d6-8271-62593276544e_cd515702.jpg?itok=9yfjdZ3u&v=1798171505"
+      "source": "tomshardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
+      "image": "https://cdn.mos.cms.futurecdn.net/ScWkdXEcbCzcmrjizukTn7-1920-80.jpg"
     },
     {
-      "title": "Heatwave in Bolivia kills 13, president says",
-      "summary": "President Rodrigo Paz says 13 people have died as temperatures reached 40C. The BBC links the heatwave to El Niño, a natural warming of parts of the Pacific Ocean that affects weather around the world.",
-      "why": "It shows how changes in the ocean can be connected to dangerous weather on land.",
+      "title": "Pigeons show how a predator warning spreads through a flock",
+      "summary": "Scientists put motion-capture gear, which records body movements, on pigeons. Ars Technica reports that awareness of danger seems to spread like a contagion as birds watch where others are looking.",
+      "why": "It reveals how a group can learn about danger through eyes alone.",
       "best": false,
       "lang": "en",
-      "source": "BBC Science",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg"
+    },
+    {
+      "title": "NASA's Artemis III Moon rocket reaches the launch pad for a fuel test",
+      "summary": "NASA says a partly assembled version of its giant Space Launch System rocket arrived at the pad in Florida on December 28 after a 10-hour trip. It is there for a tanking test, a trial of filling its fuel tanks.",
+      "why": "It is a visible step in NASA's Artemis program to explore the Moon.",
+      "best": false,
+      "lang": "en",
+      "source": "NASA Science",
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261228-mh-jls01-artemis-iii-short-stack-rollout-vab-to-lc39b-won-m28755-00-01-10-12-still002-1.png?w=2048"
+    },
+    {
+      "title": "Cyberattack keeps Nature and other science websites offline for days",
+      "summary": "Publisher Springer Nature detected a cyberattack, a break-in on its computer systems, on December 24 and says it paused some systems. The Verge reports that Nature, BioMed Central and other sites were unavailable for days.",
+      "why": "Researchers and curious readers rely on these sites to read scientific work.",
+      "best": false,
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100"
     }
   ]
 }
