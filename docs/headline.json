@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-29",
-  "title": "Trump calls Cuba a 'direct threat' after ordering strikes on Havana",
-  "summary": "Reuters reports that US President Trump ordered overnight military strikes on Havana, Cuba's capital. He has since called Cuba a \"direct threat\" to the United States.",
-  "why": "Military strikes by the US on a nearby country are a major event that could affect world politics.",
+  "date": "2026-12-30",
+  "title": "Google says advanced AI code was stolen in a Christmas hack",
+  "summary": "Google says hackers stole some of its cutting-edge AI code (the instructions that make software work). BBC reports that this adds to a wave of cyber-attacks that have been linked to powerful new AI systems.",
+  "why": "It shows that even a major tech company can have valuable AI work stolen.",
   "best": false,
   "lang": "en",
-  "source": "reuters",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-  "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+  "source": "BBC Technology",
+  "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+  "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg",
   "stories": [
     {
-      "title": "Trump calls Cuba a 'direct threat' after ordering strikes on Havana",
-      "summary": "Reuters reports that US President Trump ordered overnight military strikes on Havana, Cuba's capital. He has since called Cuba a \"direct threat\" to the United States.",
-      "why": "Military strikes by the US on a nearby country are a major event that could affect world politics.",
+      "title": "Google says advanced AI code was stolen in a Christmas hack",
+      "summary": "Google says hackers stole some of its cutting-edge AI code (the instructions that make software work). BBC reports that this adds to a wave of cyber-attacks that have been linked to powerful new AI systems.",
+      "why": "It shows that even a major tech company can have valuable AI work stolen.",
       "best": false,
       "lang": "en",
-      "source": "reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg"
     },
     {
-      "title": "Invisible light could make indoor air safer",
-      "summary": "New lamps use ultraviolet light, which our eyes cannot see, to zap disease germs indoors. MIT Technology Review says they could join air filters and fresh air as defenses against viruses like flu, if they catch on.",
-      "why": "It shows a new way we might cut the spread of illness in shared rooms.",
+      "title": "Claude helped find a possible new dwarf planet",
+      "summary": "Anthropic says a PhD student asked its AI, Claude, to find Planet 9, and it instead found a dwarf planet (a small, round-ish world) candidate in public telescope data in under five hours. A team at MIT found the same object separately.",
+      "why": "It is a concrete example of AI searching scientific data, though the claim about Claude comes from its own maker.",
+      "best": false,
+      "lang": "en",
+      "source": "Claude (YouTube)",
+      "url": "https://www.youtube.com/shorts/vRQ1ejsllKA",
+      "image": "https://i3.ytimg.com/vi/vRQ1ejsllKA/hqdefault.jpg"
+    },
+    {
+      "title": "A soaked sponge saved eggs from a 13-meter drop",
+      "summary": "Ars Technica reports that a sponge filled with hydrogel (a jelly-like material that holds water) protected eggs dropped from 13 meters. The egg, including its yolk, stayed intact five out of six times.",
+      "why": "An egg drop is an easy way to see and show how a material can protect fragile things from impact.",
       "best": true,
       "lang": "en",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600"
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg"
     },
     {
-      "title": "iPhoneの弱点修正が1年で2倍超に、AI時代は早めの更新が大切",
-      "summary": "ASCIIによると、AIの活用で脆弱性（悪用されるおそれのある弱点）が速く見つかるようになり、2026年にiOSで修正された数は前年の2倍を超えました。攻撃する側もAIを使っています。",
-      "why": "スマホの更新を後回しにすることが危険かもしれない理由がわかります。",
-      "best": false,
-      "lang": "ja",
-      "source": "ascii",
-      "url": "https://ascii.jp/elem/000/004/465/4465006/?rss",
-      "image": "https://ascii.jp/img/2026/12/28/4572546/s/e5669a5b54677e7d.jpg"
-    },
-    {
-      "title": "中国拟制定一部共81条的综合性人工智能法律",
-      "summary": "据 Tom's Hardware 报道，中国最高立法机关将审议一份AI法律草案，内容包括整合现有规定、设立监管机构，并对国内外AI实行分级安全标准（按级别设定不同要求）。该法预计明年通过。",
-      "why": "这关系到一个AI大国将如何管理这项技术。",
+      "title": "月球上的无线电频率该归谁用？",
+      "summary": "IEEE Spectrum 报道，预计约160个国家的代表将于2027年10月至11月在上海开会，分配无线电频率（无线通信使用的“频道”）。这次讨论的范围不只是地球，还包括月球。",
+      "why": "频率怎么分，关系到今后各国在月球上如何通信。",
       "best": false,
       "lang": "zh",
-      "source": "tomshardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
-      "image": "https://cdn.mos.cms.futurecdn.net/ScWkdXEcbCzcmrjizukTn7-1920-80.jpg"
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "image": "https://spectrum.ieee.org/media-library/digital-collage-of-earth-and-moon-linked-by-colorful-geometric-data-patterns.png?id=68942953&width=980"
     },
     {
-      "title": "Pigeons show how a predator warning spreads through a flock",
-      "summary": "Scientists put motion-capture gear, which records body movements, on pigeons. Ars Technica reports that awareness of danger seems to spread like a contagion as birds watch where others are looking.",
-      "why": "It reveals how a group can learn about danger through eyes alone.",
+      "title": "ルネサス、シャープ亀山第2工場を850億円で取得へ",
+      "summary": "ルネサスは、液晶で知られたシャープの工場を取得する契約を結んだと発表しました。主にAIデータセンター向けのパワー半導体（電気を制御したり変換したりする部品）を生産する拠点にします。",
+      "why": "AIの広がりが、日本の工場の役割まで変えつつあることがわかります。",
       "best": false,
-      "lang": "en",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg"
+      "lang": "ja",
+      "source": "semicon today",
+      "url": "https://semicon.today/archives/19063?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%25ab%25e3%2583%258d%25e3%2582%25b5%25e3%2582%25b9%25e3%2580%2581%25e3%2582%25b7%25e3%2583%25a3%25e3%2583%25bc%25e3%2583%2597%25e4%25ba%2580%25e5%25b1%25b1%25e7%25ac%25ac2%25e5%25b7%25a5%25e5%25a0%25b4%25e3%2582%2592850%25e5%2584%2584%25e5%2586%2586%25e3%2581%25a7%25e5%258f%2596%25e5%25be%2597%25e3%2580%2581",
+      "image": "https://semicon.today/manage/wp-content/uploads/2026/12/image-ba4b6b48.jpg"
     },
     {
-      "title": "NASA's Artemis III Moon rocket reaches the launch pad for a fuel test",
-      "summary": "NASA says a partly assembled version of its giant Space Launch System rocket arrived at the pad in Florida on December 28 after a 10-hour trip. It is there for a tanking test, a trial of filling its fuel tanks.",
-      "why": "It is a visible step in NASA's Artemis program to explore the Moon.",
+      "title": "How will we know when we've found life beyond Earth?",
+      "summary": "MIT Technology Review takes up this question in an explainer (an article that breaks down a complex topic). It looks back to a robot that stood on Mars 50 years ago.",
+      "why": "It helps you judge future headlines that claim signs of alien life.",
       "best": false,
       "lang": "en",
-      "source": "NASA Science",
-      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261228-mh-jls01-artemis-iii-short-stack-rollout-vab-to-lc39b-won-m28755-00-01-10-12-still002-1.png?w=2048"
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840"
     },
     {
-      "title": "Cyberattack keeps Nature and other science websites offline for days",
-      "summary": "Publisher Springer Nature detected a cyberattack, a break-in on its computer systems, on December 24 and says it paused some systems. The Verge reports that Nature, BioMed Central and other sites were unavailable for days.",
-      "why": "Researchers and curious readers rely on these sites to read scientific work.",
+      "title": "A 'fireball' meteor shower will start 2027",
+      "summary": "BBC reports that the Quadrantid meteor shower, streaks of light from bits of space material burning in the sky, peaks between 3 and 4 January.",
+      "why": "It is a sky event you can plan to watch and film yourself.",
       "best": false,
       "lang": "en",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "source": "BBC Science",
+      "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/794d/live/2140e790-0352-11f2-857b-116d6e26972c.jpg"
     }
   ]
 }
