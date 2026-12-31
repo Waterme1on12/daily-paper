@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T10:33+09:00",
+  "checked": "2026-12-31T10:17+09:00",
   "connected": true,
   "sources": [
     {
@@ -42,7 +42,7 @@
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "ok": true,
-      "found": 3
+      "found": 2
     },
     {
       "name": "Google DeepMind",
@@ -54,13 +54,13 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/feeds/feed.rss",
       "ok": true,
-      "found": 3
+      "found": 4
     },
     {
       "name": "Lenny's Newsletter",
       "url": "https://www.lennysnewsletter.com/feed",
       "ok": true,
-      "found": 1
+      "found": 0
     },
     {
       "name": "MIT News",
@@ -72,7 +72,7 @@
       "name": "MIT Technology Review",
       "url": "https://www.technologyreview.com/feed/",
       "ok": true,
-      "found": 2
+      "found": 3
     },
     {
       "name": "NASA News",
@@ -114,13 +114,13 @@
       "name": "semicon today",
       "url": "https://semicon.today/?1790166700",
       "ok": true,
-      "found": 4
+      "found": 5
     },
     {
       "name": "Simon Willison",
       "url": "https://simonwillison.net/atom/everything/",
       "ok": true,
-      "found": 3
+      "found": 4
     },
     {
       "name": "The Verge",

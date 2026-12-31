@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-30",
-  "title": "Google says advanced AI code was stolen in a Christmas hack",
-  "summary": "Google says hackers stole some of its cutting-edge AI code (the instructions that make software work). BBC reports that this adds to a wave of cyber-attacks that have been linked to powerful new AI systems.",
-  "why": "It shows that even a major tech company can have valuable AI work stolen.",
-  "best": false,
+  "date": "2026-12-31",
+  "title": "A new kind of job: training a brain implant to help someone speak",
+  "summary": "MIT Technology Review describes how Nicholas Card began training sessions in 2023 with Casey Harrell, whose speech was badly affected by ALS, a disease that weakens muscle control. Surgeons had placed tiny sensors in the part of Harrell's brain that controls speech movements.",
+  "why": "It shows that a brain implant needs training with its user, not just surgery.",
+  "best": true,
   "lang": "en",
-  "source": "BBC Technology",
-  "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg",
+  "source": "MIT Technology Review",
+  "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600",
   "stories": [
     {
-      "title": "Google says advanced AI code was stolen in a Christmas hack",
-      "summary": "Google says hackers stole some of its cutting-edge AI code (the instructions that make software work). BBC reports that this adds to a wave of cyber-attacks that have been linked to powerful new AI systems.",
-      "why": "It shows that even a major tech company can have valuable AI work stolen.",
-      "best": false,
-      "lang": "en",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg"
-    },
-    {
-      "title": "Claude helped find a possible new dwarf planet",
-      "summary": "Anthropic says a PhD student asked its AI, Claude, to find Planet 9, and it instead found a dwarf planet (a small, round-ish world) candidate in public telescope data in under five hours. A team at MIT found the same object separately.",
-      "why": "It is a concrete example of AI searching scientific data, though the claim about Claude comes from its own maker.",
-      "best": false,
-      "lang": "en",
-      "source": "Claude (YouTube)",
-      "url": "https://www.youtube.com/shorts/vRQ1ejsllKA",
-      "image": "https://i3.ytimg.com/vi/vRQ1ejsllKA/hqdefault.jpg"
-    },
-    {
-      "title": "A soaked sponge saved eggs from a 13-meter drop",
-      "summary": "Ars Technica reports that a sponge filled with hydrogel (a jelly-like material that holds water) protected eggs dropped from 13 meters. The egg, including its yolk, stayed intact five out of six times.",
-      "why": "An egg drop is an easy way to see and show how a material can protect fragile things from impact.",
+      "title": "A new kind of job: training a brain implant to help someone speak",
+      "summary": "MIT Technology Review describes how Nicholas Card began training sessions in 2023 with Casey Harrell, whose speech was badly affected by ALS, a disease that weakens muscle control. Surgeons had placed tiny sensors in the part of Harrell's brain that controls speech movements.",
+      "why": "It shows that a brain implant needs training with its user, not just surgery.",
       "best": true,
       "lang": "en",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg"
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600"
     },
     {
-      "title": "月球上的无线电频率该归谁用？",
-      "summary": "IEEE Spectrum 报道，预计约160个国家的代表将于2027年10月至11月在上海开会，分配无线电频率（无线通信使用的“频道”）。这次讨论的范围不只是地球，还包括月球。",
-      "why": "频率怎么分，关系到今后各国在月球上如何通信。",
+      "title": "UK recruiter reports a near 80% drop in graduate job ads",
+      "summary": "Reed, which Tom's Hardware calls the UK's biggest recruitment firm, says graduate jobs advertised on its website have fallen sharply. Tom's Hardware links the drop to AI and says programming (writing computer code) is among the hardest-hit areas.",
+      "why": "It matters to anyone starting a career, though a fall in ads on one website does not by itself prove AI is the cause.",
+      "best": false,
+      "lang": "en",
+      "source": "tomshardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+      "image": "https://cdn.mos.cms.futurecdn.net/bon9RGyjAknqiA7YFZPLSn-1920-80.jpg"
+    },
+    {
+      "title": "LUMEN：在月球等极暗地区绘制三维地图的技术",
+      "summary": "NASA 介绍的 LUMEN 技术，目标是在光线极弱的环境里做三维测绘，也就是画出带高低起伏的立体地图。NASA 表示，传统方法目前很难准确测绘这些阴暗地形。",
+      "why": "它让我们了解，为什么在黑暗中“看清地形”是太空探索的一道难题。",
       "best": false,
       "lang": "zh",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "image": "https://spectrum.ieee.org/media-library/digital-collage-of-earth-and-moon-linked-by-colorful-geometric-data-patterns.png?id=68942953&width=980"
+      "source": "NASA Science",
+      "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/lumen/",
+      "image": "https://images-assets.nasa.gov/image/art001e002164/art001e002164~large.jpg?w=1920&h=1517&fit=clip&crop=faces%2Cfocalpoint"
     },
     {
-      "title": "ルネサス、シャープ亀山第2工場を850億円で取得へ",
-      "summary": "ルネサスは、液晶で知られたシャープの工場を取得する契約を結んだと発表しました。主にAIデータセンター向けのパワー半導体（電気を制御したり変換したりする部品）を生産する拠点にします。",
-      "why": "AIの広がりが、日本の工場の役割まで変えつつあることがわかります。",
+      "title": "Snapchat agrees to new teen limits in US child safety settlement",
+      "summary": "Snapchat says it will add a 90-minute daily limit for teens, night-time restrictions and new controls over its feed, the stream of posts the app picks for you. The BBC reports the settlement is worth up to $500m, while The Verge reports $350m going to 39 states.",
+      "why": "It shows how legal action can change the way an app is designed.",
+      "best": false,
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "東北大学、半導体を試作できる共用施設を東京に開設へ",
+      "summary": "東北大学と三井不動産は、「東北大学μSIC TOKYO」を2027年夏に東京・江東区で開くと発表しました。約40台の装置と設計ツールがあり、自分で装置を持たなくても半導体（電子機器を動かす小さな部品）の試作ができます。",
+      "why": "半導体を学ぶ人が、実際の機器に触れる場が首都圏に広がります。",
       "best": false,
       "lang": "ja",
       "source": "semicon today",
-      "url": "https://semicon.today/archives/19063?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%25ab%25e3%2583%258d%25e3%2582%25b5%25e3%2582%25b9%25e3%2580%2581%25e3%2582%25b7%25e3%2583%25a3%25e3%2583%25bc%25e3%2583%2597%25e4%25ba%2580%25e5%25b1%25b1%25e7%25ac%25ac2%25e5%25b7%25a5%25e5%25a0%25b4%25e3%2582%2592850%25e5%2584%2584%25e5%2586%2586%25e3%2581%25a7%25e5%258f%2596%25e5%25be%2597%25e3%2580%2581",
-      "image": "https://semicon.today/manage/wp-content/uploads/2026/12/image-ba4b6b48.jpg"
+      "url": "https://semicon.today/archives/19068?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2580%258c%25e8%25a3%2585%25e7%25bd%25ae%25e3%2582%2592%25e6%258c%2581%25e3%2581%259f%25e3%2581%259a%25e3%2581%25ab%25e8%25a9%25a6%25e4%25bd%259c%25e3%2580%258d%25e3%2581%258c%25e4%25ba%25ba%25e3%2582%2592%25e8%2582%25b2%25e3%2581%25a6%25e3%2582%258b%25e3%2580%2581%25e6%259d%25b1%25e5%258c%2597%25e5%25a4%25a7%25ce%25bcsic-t",
+      "image": "https://semicon.today/manage/wp-content/uploads/2026/12/image-93abadaa.jpg"
     },
     {
-      "title": "How will we know when we've found life beyond Earth?",
-      "summary": "MIT Technology Review takes up this question in an explainer (an article that breaks down a complex topic). It looks back to a robot that stood on Mars 50 years ago.",
-      "why": "It helps you judge future headlines that claim signs of alien life.",
+      "title": "Political loyalty can outweigh personal experience on antidepressants",
+      "summary": "Ars Technica reports that giving people information about RFK Jr.'s statements on antidepressants (medicines for depression) made an existing political divide worse.",
+      "why": "It helps explain how politics can shape what people believe about health.",
       "best": false,
       "lang": "en",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840"
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg"
     },
     {
-      "title": "A 'fireball' meteor shower will start 2027",
-      "summary": "BBC reports that the Quadrantid meteor shower, streaks of light from bits of space material burning in the sky, peaks between 3 and 4 January.",
-      "why": "It is a sky event you can plan to watch and film yourself.",
+      "title": "A 3D-printed drone sets a 727 km/h speed record",
+      "summary": "Aerospace engineer Ben Biggs flew a bullet-shaped quadcopter, a drone with four propellers, to a two-way average of 727.4 km/h (451 mph). Drone maker 3D printers from Bambu Lab, which also provided funding, helped build the winning design.",
+      "why": "It is a vivid example of what 3D printing can do in engineering.",
       "best": false,
       "lang": "en",
-      "source": "BBC Science",
-      "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/794d/live/2140e790-0352-11f2-857b-116d6e26972c.jpg"
+      "source": "tomshardware",
+      "url": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design",
+      "image": "https://cdn.mos.cms.futurecdn.net/EbmrpN292g8u4LR5iuGbbP-1920-80.jpg"
     }
   ]
 }
