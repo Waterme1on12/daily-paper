@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-31",
-  "title": "A new kind of job: training a brain implant to help someone speak",
-  "summary": "MIT Technology Review describes how Nicholas Card began training sessions in 2023 with Casey Harrell, whose speech was badly affected by ALS, a disease that weakens muscle control. Surgeons had placed tiny sensors in the part of Harrell's brain that controls speech movements.",
-  "why": "It shows that a brain implant needs training with its user, not just surgery.",
-  "best": true,
+  "date": "2027-01-01",
+  "title": "US agencies warn that AI found weaknesses in widely used encryption",
+  "summary": "Tom's Hardware reports that five US federal agencies say AI labs' discoveries put some public-key cryptography (a way of locking data and proving identity online) at risk, and they urge quick fixes. Chrome and Firefox are preparing to drop P-256 certificates, a common type of website ID, by March 2027.",
+  "why": "This kind of security helps protect everyday websites and private data.",
+  "best": false,
   "lang": "en",
-  "source": "MIT Technology Review",
-  "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600",
+  "source": "tomshardware",
+  "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+  "image": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg",
   "stories": [
     {
-      "title": "A new kind of job: training a brain implant to help someone speak",
-      "summary": "MIT Technology Review describes how Nicholas Card began training sessions in 2023 with Casey Harrell, whose speech was badly affected by ALS, a disease that weakens muscle control. Surgeons had placed tiny sensors in the part of Harrell's brain that controls speech movements.",
-      "why": "It shows that a brain implant needs training with its user, not just surgery.",
-      "best": true,
-      "lang": "en",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600"
-    },
-    {
-      "title": "UK recruiter reports a near 80% drop in graduate job ads",
-      "summary": "Reed, which Tom's Hardware calls the UK's biggest recruitment firm, says graduate jobs advertised on its website have fallen sharply. Tom's Hardware links the drop to AI and says programming (writing computer code) is among the hardest-hit areas.",
-      "why": "It matters to anyone starting a career, though a fall in ads on one website does not by itself prove AI is the cause.",
+      "title": "US agencies warn that AI found weaknesses in widely used encryption",
+      "summary": "Tom's Hardware reports that five US federal agencies say AI labs' discoveries put some public-key cryptography (a way of locking data and proving identity online) at risk, and they urge quick fixes. Chrome and Firefox are preparing to drop P-256 certificates, a common type of website ID, by March 2027.",
+      "why": "This kind of security helps protect everyday websites and private data.",
       "best": false,
       "lang": "en",
       "source": "tomshardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
-      "image": "https://cdn.mos.cms.futurecdn.net/bon9RGyjAknqiA7YFZPLSn-1920-80.jpg"
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "image": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg"
     },
     {
-      "title": "LUMEN：在月球等极暗地区绘制三维地图的技术",
-      "summary": "NASA 介绍的 LUMEN 技术，目标是在光线极弱的环境里做三维测绘，也就是画出带高低起伏的立体地图。NASA 表示，传统方法目前很难准确测绘这些阴暗地形。",
-      "why": "它让我们了解，为什么在黑暗中“看清地形”是太空探索的一道难题。",
-      "best": false,
-      "lang": "zh",
-      "source": "NASA Science",
-      "url": "https://www.nasa.gov/ames/intelligent-systems/distributed-spacecraft-autonomy/lumen/",
-      "image": "https://images-assets.nasa.gov/image/art001e002164/art001e002164~large.jpg?w=1920&h=1517&fit=clip&crop=faces%2Cfocalpoint"
-    },
-    {
-      "title": "Snapchat agrees to new teen limits in US child safety settlement",
-      "summary": "Snapchat says it will add a 90-minute daily limit for teens, night-time restrictions and new controls over its feed, the stream of posts the app picks for you. The BBC reports the settlement is worth up to $500m, while The Verge reports $350m going to 39 states.",
-      "why": "It shows how legal action can change the way an app is designed.",
+      "title": "AI-powered method could help build stronger magnets for fusion energy",
+      "summary": "MIT researchers developed a way to simulate how tiny flaws affect superconducting magnets, which carry electricity with no resistance. These magnets make smaller fusion reactors possible (fusion is the process that powers the Sun).",
+      "why": "It shows how AI could help solve a real engineering problem in clean energy research.",
       "best": false,
       "lang": "en",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100"
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Fusion-Magnets-01.jpg?itok=2fNklFlC"
     },
     {
-      "title": "東北大学、半導体を試作できる共用施設を東京に開設へ",
-      "summary": "東北大学と三井不動産は、「東北大学μSIC TOKYO」を2027年夏に東京・江東区で開くと発表しました。約40台の装置と設計ツールがあり、自分で装置を持たなくても半導体（電子機器を動かす小さな部品）の試作ができます。",
-      "why": "半導体を学ぶ人が、実際の機器に触れる場が首都圏に広がります。",
+      "title": "Claude users sue Anthropic over alleged hidden scanning software",
+      "summary": "Two subscribers filed a proposed class action (a lawsuit on behalf of a larger group) in California. They allege that Claude Desktop updates secretly installed a component called Umber Finch that inspected users' computers without consent.",
+      "why": "The case raises a key question about what AI apps may do on your computer; the claims are allegations, not court findings.",
+      "best": false,
+      "lang": "en",
+      "source": "tomshardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+      "image": "https://cdn.mos.cms.futurecdn.net/uspghMRRak5KCns9UMYngD-1920-80.jpg"
+    },
+    {
+      "title": "Wildcats breed in England for the first time in a century",
+      "summary": "The BBC reports that wildcats, a critically endangered species, have bred after being released in Somerset in 2025.",
+      "why": "It is a clear example of how releasing animals can help bring a lost species back.",
+      "best": true,
+      "lang": "en",
+      "source": "BBC Science",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fd09/live/092ecb80-030b-11ef-9925-2d623391649b.png"
+    },
+    {
+      "title": "特朗普签署法案，禁止中国汽车进入美国市场",
+      "summary": "据BBC报道，特朗普签署了一项法律，禁止中国汽车在美国市场销售。此前，各方对国家安全和就业问题表示担忧。",
+      "why": "这是美国几十年来针对汽车行业的最大举措之一，显示贸易与安全问题正紧密相连。",
+      "best": false,
+      "lang": "zh",
+      "source": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+    },
+    {
+      "title": "中国でAIの「トークン」流通が加速",
+      "summary": "SEMICON.TODAYによると、中国ではトークン（AIが文章を処理するときの小さな単位）を供給する仕組み作りが急速に進んでいます。江蘇省では月間の呼び出し量が880.9兆に達しました。",
+      "why": "AIの計算能力が、サービスとして売買される基盤になりつつあることがわかります。",
       "best": false,
       "lang": "ja",
       "source": "semicon today",
-      "url": "https://semicon.today/archives/19068?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2580%258c%25e8%25a3%2585%25e7%25bd%25ae%25e3%2582%2592%25e6%258c%2581%25e3%2581%259f%25e3%2581%259a%25e3%2581%25ab%25e8%25a9%25a6%25e4%25bd%259c%25e3%2580%258d%25e3%2581%258c%25e4%25ba%25ba%25e3%2582%2592%25e8%2582%25b2%25e3%2581%25a6%25e3%2582%258b%25e3%2580%2581%25e6%259d%25b1%25e5%258c%2597%25e5%25a4%25a7%25ce%25bcsic-t",
-      "image": "https://semicon.today/manage/wp-content/uploads/2026/12/image-93abadaa.jpg"
+      "url": "https://semicon.today/archives/19283?utm_source=rss&utm_medium=rss&utm_campaign=%25e4%25b8%25ad%25e5%259b%25bd%25e3%2581%25a7ai%25e3%2581%25ae%25e3%2580%258c%25e3%2583%2588%25e3%2583%25bc%25e3%2582%25af%25e3%2583%25b3%25e3%2580%258d%25e5%258f%2596%25e5%25bc%2595%25e3%2581%258c%25e5%258a%25a0%25e9%2580%259f%25e3%2580%2581%25e8%25a8%2588%25e7%25ae%2597%25e8%2583%25bd%25e5%258a%259b%25e3%2582%25a4%25e3%2583%25b3",
+      "image": "https://semicon.today/manage/wp-content/uploads/2025/06/SRMICON.TODAY_SP.jpg"
     },
     {
-      "title": "Political loyalty can outweigh personal experience on antidepressants",
-      "summary": "Ars Technica reports that giving people information about RFK Jr.'s statements on antidepressants (medicines for depression) made an existing political divide worse.",
-      "why": "It helps explain how politics can shape what people believe about health.",
+      "title": "Amazon's ancient \"fungus\" turns out to be real bread",
+      "summary": "Ars Technica reports that Amazon \"indigenous breads,\" once thought to be a fungus, were actually bread. People apparently made them and stored them in the soil.",
+      "why": "It shows how science can correct an old mistake and reveal how people once handled food.",
       "best": false,
       "lang": "en",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg"
-    },
-    {
-      "title": "A 3D-printed drone sets a 727 km/h speed record",
-      "summary": "Aerospace engineer Ben Biggs flew a bullet-shaped quadcopter, a drone with four propellers, to a two-way average of 727.4 km/h (451 mph). Drone maker 3D printers from Bambu Lab, which also provided funding, helped build the winning design.",
-      "why": "It is a vivid example of what 3D printing can do in engineering.",
-      "best": false,
-      "lang": "en",
-      "source": "tomshardware",
-      "url": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design",
-      "image": "https://cdn.mos.cms.futurecdn.net/EbmrpN292g8u4LR5iuGbbP-1920-80.jpg"
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg"
     }
   ]
 }
