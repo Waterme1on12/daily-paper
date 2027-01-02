@@ -1,83 +1,83 @@
 {
-  "date": "2027-01-01",
-  "title": "US agencies warn that AI found weaknesses in widely used encryption",
-  "summary": "Tom's Hardware reports that five US federal agencies say AI labs' discoveries put some public-key cryptography (a way of locking data and proving identity online) at risk, and they urge quick fixes. Chrome and Firefox are preparing to drop P-256 certificates, a common type of website ID, by March 2027.",
-  "why": "This kind of security helps protect everyday websites and private data.",
+  "date": "2027-01-02",
+  "title": "US and Israel launch new airstrikes on Iran",
+  "summary": "Reuters reports that the US and Israel have launched new airstrikes, or attacks from the air, on Iran after a months-long pause in fighting. President Trump says the US attack used missiles, aircraft and drones (aircraft with no pilot on board).",
+  "why": "A return to fighting after months of relative calm is a major turn in world events.",
   "best": false,
   "lang": "en",
-  "source": "tomshardware",
-  "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
-  "image": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg",
+  "source": "reuters",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+  "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
   "stories": [
     {
-      "title": "US agencies warn that AI found weaknesses in widely used encryption",
-      "summary": "Tom's Hardware reports that five US federal agencies say AI labs' discoveries put some public-key cryptography (a way of locking data and proving identity online) at risk, and they urge quick fixes. Chrome and Firefox are preparing to drop P-256 certificates, a common type of website ID, by March 2027.",
-      "why": "This kind of security helps protect everyday websites and private data.",
+      "title": "US and Israel launch new airstrikes on Iran",
+      "summary": "Reuters reports that the US and Israel have launched new airstrikes, or attacks from the air, on Iran after a months-long pause in fighting. President Trump says the US attack used missiles, aircraft and drones (aircraft with no pilot on board).",
+      "why": "A return to fighting after months of relative calm is a major turn in world events.",
       "best": false,
       "lang": "en",
-      "source": "tomshardware",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
-      "image": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg"
+      "source": "reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "AI-powered method could help build stronger magnets for fusion energy",
-      "summary": "MIT researchers developed a way to simulate how tiny flaws affect superconducting magnets, which carry electricity with no resistance. These magnets make smaller fusion reactors possible (fusion is the process that powers the Sun).",
-      "why": "It shows how AI could help solve a real engineering problem in clean energy research.",
+      "title": "Anthropic says it sent Claude users' data to another company by mistake",
+      "summary": "Anthropic says it \"unintentionally\" sent Claude chat titles and location data to Sift, a service that helps prevent fraud, for more than two years. The company says Sift did not need all of this data.",
+      "why": "It shows that information about your AI chats can travel further than you expect.",
       "best": false,
       "lang": "en",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
-      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Fusion-Magnets-01.jpg?itok=2fNklFlC"
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "Claude users sue Anthropic over alleged hidden scanning software",
-      "summary": "Two subscribers filed a proposed class action (a lawsuit on behalf of a larger group) in California. They allege that Claude Desktop updates secretly installed a component called Umber Finch that inspected users' computers without consent.",
-      "why": "The case raises a key question about what AI apps may do on your computer; the claims are allegations, not court findings.",
-      "best": false,
-      "lang": "en",
-      "source": "tomshardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
-      "image": "https://cdn.mos.cms.futurecdn.net/uspghMRRak5KCns9UMYngD-1920-80.jpg"
-    },
-    {
-      "title": "Wildcats breed in England for the first time in a century",
-      "summary": "The BBC reports that wildcats, a critically endangered species, have bred after being released in Somerset in 2025.",
-      "why": "It is a clear example of how releasing animals can help bring a lost species back.",
+      "title": "Soap films can help model strange quantum swirls",
+      "summary": "The math for soapy liquid flowing around an object matches how some quantum vortexes behave. A vortex is a swirl, and \"quantum\" refers to the physics of extremely small things.",
+      "why": "Something as familiar as soap can help you picture a very strange kind of physics.",
       "best": true,
       "lang": "en",
-      "source": "BBC Science",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fd09/live/092ecb80-030b-11ef-9925-2d623391649b.png"
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg"
     },
     {
-      "title": "特朗普签署法案，禁止中国汽车进入美国市场",
-      "summary": "据BBC报道，特朗普签署了一项法律，禁止中国汽车在美国市场销售。此前，各方对国家安全和就业问题表示担忧。",
-      "why": "这是美国几十年来针对汽车行业的最大举措之一，显示贸易与安全问题正紧密相连。",
+      "title": "克什米尔雪崩造成至少72人死亡",
+      "summary": "据BBC报道，印控克什米尔一个偏远村庄的雪崩已造成至少72人死亡。救援仍在进行，死亡人数预计还会上升。雪崩是指大量积雪突然从山坡上滑下来。",
+      "why": "这是一场伤亡严重、情况仍在发展的灾难。",
       "best": false,
       "lang": "zh",
-      "source": "BBC Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+      "source": "BBC Science",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "中国でAIの「トークン」流通が加速",
-      "summary": "SEMICON.TODAYによると、中国ではトークン（AIが文章を処理するときの小さな単位）を供給する仕組み作りが急速に進んでいます。江蘇省では月間の呼び出し量が880.9兆に達しました。",
-      "why": "AIの計算能力が、サービスとして売買される基盤になりつつあることがわかります。",
+      "title": "中国、車の重要な操作に物理ボタンを義務化へ",
+      "summary": "中国は、ウインカーやワイパーなど9つの重要な機能に、画面とは別の実際に触れるボタンやレバーなどを義務付けます。新しく認可を申請する車は2028年7月から、認可済みの車は2029年1月からが対象です。",
+      "why": "「何でもタッチパネル」という車の設計の流れを見直す動きです。",
       "best": false,
       "lang": "ja",
-      "source": "semicon today",
-      "url": "https://semicon.today/archives/19283?utm_source=rss&utm_medium=rss&utm_campaign=%25e4%25b8%25ad%25e5%259b%25bd%25e3%2581%25a7ai%25e3%2581%25ae%25e3%2580%258c%25e3%2583%2588%25e3%2583%25bc%25e3%2582%25af%25e3%2583%25b3%25e3%2580%258d%25e5%258f%2596%25e5%25bc%2595%25e3%2581%258c%25e5%258a%25a0%25e9%2580%259f%25e3%2580%2581%25e8%25a8%2588%25e7%25ae%2597%25e8%2583%25bd%25e5%258a%259b%25e3%2582%25a4%25e3%2583%25b3",
-      "image": "https://semicon.today/manage/wp-content/uploads/2025/06/SRMICON.TODAY_SP.jpg"
+      "source": "ascii",
+      "url": "https://ascii.jp/elem/000/004/465/4465357/?rss",
+      "image": "https://ascii.jp/img/2027/01/01/4573144/s/26f86151440eea8c.jpg"
     },
     {
-      "title": "Amazon's ancient \"fungus\" turns out to be real bread",
-      "summary": "Ars Technica reports that Amazon \"indigenous breads,\" once thought to be a fungus, were actually bread. People apparently made them and stored them in the soil.",
-      "why": "It shows how science can correct an old mistake and reveal how people once handled food.",
+      "title": "A new US law sets the direction for NASA",
+      "summary": "NASA says President Trump signed a law on December 30 that had support from both major parties. It guides the agency's work and authorizes, or approves, funding levels for the 2027 budget year.",
+      "why": "Laws like this shape what NASA does in space exploration, science and aircraft research.",
       "best": false,
       "lang": "en",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg"
+      "source": "NASA News",
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080"
+    },
+    {
+      "title": "Classic Dracula and Frankenstein films are now free to reuse in the US",
+      "summary": "Bela Lugosi's Dracula and Boris Karloff's Frankenstein have entered the public domain, meaning US copyright no longer limits their reuse. Other works from 1931 and sound recordings from 1926 are also joining.",
+      "why": "If you make videos, this gives you more old material you can legally build on in the US.",
+      "best": false,
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0,0,100,100"
     }
   ]
 }

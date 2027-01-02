@@ -1,12 +1,12 @@
 {
-  "checked": "2027-01-01T10:37+09:00",
+  "checked": "2027-01-02T10:36+09:00",
   "connected": true,
   "sources": [
     {
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "ok": true,
-      "found": 4
+      "found": 5
     },
     {
       "name": "ascii",
@@ -24,13 +24,13 @@
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
       "ok": true,
-      "found": 4
+      "found": 0
     },
     {
       "name": "Claude (YouTube)",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV03SRZXJEz-hchIAogeJOg",
       "ok": true,
-      "found": 1
+      "found": 0
     },
     {
       "name": "Claude Code (GitHub)",
@@ -54,7 +54,7 @@
       "name": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/feeds/feed.rss",
       "ok": true,
-      "found": 4
+      "found": 2
     },
     {
       "name": "Lenny's Newsletter",
@@ -66,13 +66,13 @@
       "name": "MIT News",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "found": 1
+      "found": 0
     },
     {
       "name": "MIT Technology Review",
       "url": "https://www.technologyreview.com/feed/",
-      "ok": true,
-      "found": 1
+      "ok": false,
+      "found": 0
     },
     {
       "name": "NASA News",
@@ -114,13 +114,13 @@
       "name": "semicon today",
       "url": "https://semicon.today/?1790166700",
       "ok": true,
-      "found": 5
+      "found": 0
     },
     {
       "name": "Simon Willison",
       "url": "https://simonwillison.net/atom/everything/",
       "ok": true,
-      "found": 2
+      "found": 4
     },
     {
       "name": "The Verge",
